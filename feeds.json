@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:35:27.611534+00:00",
+  "updated": "2026-11-30T20:52:32.945157+00:00",
   "articles": [
     {
       "source": "Food Safety News",
@@ -65,6 +65,13 @@
       "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
+      "source": "Food Safety UK & EU",
+      "title": "UK Salmonella outbreak captures public’s attention - Food Safety News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmtNOHFuZzltX3ByeUZublBoYW50Nk5xSV9xZUdHNzI1dmFMSjdseGgwWm0yWDR1bUJHQUhMUFFTZHJmeVFScEtNT0kzV2xnWGI1Mlp1bFJWMVp2OHp2MDAwVndfc19jZjdDVWZycmRxV0R1NG1rUVpGLW9IbTk4Y3BjQ0NnSE5EZVFSX3p2RU1NZDA?oc=5",
+      "description": "UK Salmonella outbreak captures public’s attention Food Safety News",
+      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
       "source": "Listeria Outbreaks",
       "title": "Seafood Recall Update as FDA Sets Most Serious Risk Level Over Listeria - Newsweek",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZpMEVpOXR4clM4S3YzaDhPNE84Q3B2Y2R6MkpjWXRxM2t6U3JMZ2o0eUJ0MFBodVZFbG55UTFOekUtVmlXUldWOWlZRlo1YXZJTGlRWTVKN3Z6UDdoT1doVkR2elhNcDljWWtiMU5raGFFcWx6WGs0cnJxbkFUWjBJVnlpbFhWQ0t3cV9YR1FoYW1RYTBYS0s0UDZsc0dDWDhGRENFZWk?oc=5",
@@ -100,18 +107,18 @@
       "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "HPP Innovation & Research",
-      "title": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow - Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUR5ampCdVZMeHN3bUJBczh3aHhXVnZoSGpDcU80LXBBaENzLWxHWTZLbVdQVWZuWHNXTkdqS1E2SFpfOWlYSXZNRFNqZG5PZkJNRk9nRDR6aGxJVF8xMUtZVnJTU2xfSVVzc2YyYUVJeWt0TEcxcmF0RzdZdENVN1dMOVRuYXJGNElQRWdtcXAyOWJDZVlsLW56ZW5NZXhsanpZZmVSQ1dPQ2pOdlMzZW9hNmRJSXlC?oc=5",
-      "description": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow Morning Ag Clips",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Healthcare & Medical",
       "title": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 - Fortune Business Insights",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEYwb0FKSE1PSTZtQ1IwTHB1ZHBIbzhSc1piZnR6VTRpODRIaDRUaUx1cGZEVldYT0FjSkdEQ0tpNWVITDZ2eXl5TC1IOFM0V0Qwd0ZLaG9RSlp0WXI5V3NEV0pCYTg5RHFIb0NjOWVmcFVxU0ZILVhHdS10cWVtTk5qTVNfcVk?oc=5",
       "description": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 Fortune Business Insights",
       "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "UK HPP Industry",
+      "title": "Event: HPP Innovation Summit - Business Cornwall",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2J2Wk5zX0dsekRzbHhzZUFJVWF4MHU1eUs2UFpxRldPbUhkeUNTTnJOUURzNFFCbzlIUVJ4dndxYjVZMkZSczFQNTM2WmNydVFjbEVvcF9tVHdsWGxtT3RSQ0d1aE1rTlF3TktVVHZoTEtpUHFaZFVHOWx5M3FlUGd2TU5PX0xDX1BDTW5KQWk0cU1GckxEbTNTNkRKdndZ?oc=5",
+      "description": "Event: HPP Innovation Summit Business Cornwall",
+      "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Juices & Beverages",
@@ -142,6 +149,20 @@
       "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT"
     },
     {
+      "source": "Listeria Outbreaks",
+      "title": "Outbreak Investigation of E. coli O145:H28: Frozen Blueberries (July 2026) - U.S. Food and Drug Administration (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMFBlMFg4UU1DSUxIdDhRQnpSc0F5RjBmTWE3Z0NMcGlvVEo5azJKdmR2T2t3N0RoRHpWTGJtZFRldkgtRWx4UnhKYUJNbUxCMEhDWW1kUFhFa1VoVmsxazFqLUFTdXdGYjYwUEp6XzNHMFptSDhjUGNNdmxjdjVSWDJya2FBUVgwUlFZd2E1Z0lHZDg2ZDZsOHp5YVZUS3BiVDFtZ0E0QTJZelZDMTRocERmMUw0UFEtcEZ3?oc=5",
+      "description": "Outbreak Investigation of E. coli O145:H28: Frozen Blueberries (July 2026) U.S. Food and Drug Administration (.gov)",
+      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "Purée Juice Bar Opens Thursday! - PoPville",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RVTdKX3VEbnd4dzZTbGFlQ2lMczIta1RzSkc1NXR1bzdFeEk0eTBVUll1Y2FSVWR5d3ZGVmlrZmctY0ROOTF2WkFSb1hyX0xPUmNldktIYV9yNlVRaUFpWGdKQ04wd0J0OHpQd0ktLWFaV0doUGZieg?oc=5",
+      "description": "Purée Juice Bar Opens Thursday! PoPville",
+      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
+    },
+    {
       "source": "Quintus Technologies",
       "title": "Wallwork to showcase increased HIP capacity at Formnext 2026 - PES Media",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmxFcWZGNzllUmd6LUFoYThUcW40QkhJUXk1Vm81VmpaU0FFN0RkZndncTctN1F5RThJRUVsS3UwVXg1NU1TYUVpaDU0MFhBbGRxZDVNNl9XX0lPU0JScU04UXRXMHU4R3JseWp4T05sdEFVYkNBZW5RVUMzQzZuMG9wSmgydjZJWnVjUjR3?oc=5",
@@ -153,6 +174,13 @@
       "title": "FDA Opened a New Listeria Outbreak Investigation on September 30, 2026: 11 Sick, No Food Named, No States Listed. Here Is What Pregnant Women, Older Adults and Everyone Else Should Know. - Food Poison Journal",
       "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOOUNMd21hSngzQmxUUG1HRW9vSkd3amJJWFNPdWgyYkhhd0VhQjl2U2VtaVlySHZKUk5OUFFCQ3p3R2V5MUlvQ2xiU0l2YmxPVFdGbVlUSklTZkhrN0kwaXY3RTduSUxkUS1GbXV1NWJkSEwwM3FoZndmRDI0bHBmNXpvSW03aTFybFRsMm1Kcy1ZRGZNS2ZRUVNYWjB1dUZzQjM4aWtISlJDeDhXWWF6YXRUSFRrYXN3NkN4RHFhcGI3dEhYV28wWHk0UC1ZcmNnRlpaM0ExS2lYMGwtVV82aklMbnl4eUNoaFFpY0JOaU1NNmpKcTBhWmhRLVdVWVhxUndHR0M1Vy11YmMyWUxVZTFIUUszY1hnNXVUTkhTaXhiT040RWxseVAtZUx5MmV6Y1d6LTJhdXFpSkcxNk16NEt1Qk83MzB2SkU4SlpjQnBjM2pWT2I1SDlwR0xjUQ?oc=5",
       "description": "FDA Opened a New Listeria Outbreak Investigation on September 30, 2026: 11 Sick, No Food Named, No States Listed. Here Is What Pregnant Women, Older Adults and Everyone Else Should Know. Food Poison Journal",
+      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "UK HPP Industry",
+      "title": "ROSS details 600-gallon pressure vessel - bestmag.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SMmp2VUNXOVI2SVM5VUNYUjh3QTNzTk9RXzZKU3hwRHBKZTlhWmJOOHM1LVVwVzFHSDd4TGdvQ2p1a3VTMl9GVHd2a0FLamxweV90R25YdjdBejVKN0RZTXMzX2lTRmo3RXpRYVBscFlpV2FJ?oc=5",
+      "description": "ROSS details 600-gallon pressure vessel bestmag.co.uk",
       "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
@@ -171,17 +199,10 @@
     },
     {
       "source": "UK Food Industry",
-      "title": "Multivac UK to open new CX and innovation centre in Manchester - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmc2cnZsZzY5X0VacGx5ZjQ2VF9jMFBzQ3ExVkhYMVhJd0t2ZlppYlZ1dDBnaG1UTGdkeDVDUmRNaXhsOGtYejV6c1VvRkcxYkZPMUxVM3NSLWNseHBYc3UxVUJxT08tc3A3Wm5BMzdtb0JUTVJJN0R0TFNQMlVrZkRPamo2U1VVaC1FX2J6OHBnYUhKOGhsRUhjZlFQVEZZTDgwbThwQ0VldzQxQjA1eEN0Q0FWQ3VsSms3R2ZHNklzMGhoNmM0?oc=5",
-      "description": "Multivac UK to open new CX and innovation centre in Manchester Food Manufacture",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Dairy",
-      "title": "Microbial responses to emerging technologies in fermented dairy processing: Implications for product development - Wiley Online Library",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMcUFFaXNZYnBIMldNRHprcmdvMEpXZ3Bkb3JMdGNJcUQ3UnpjQl9nLU84cFR6M2tfNEdWcmZwY00xeUZlakhBVHByZjRmbmU0SnJ6VThvZVdsVXlHQVd0VGx6Qk5tS0RZTWJZcnlaSmFkUQ?oc=5",
-      "description": "Microbial responses to emerging technologies in fermented dairy processing: Implications for product development Wiley Online Library",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT"
+      "title": "Innovation activity by sector - UK innovation survey 2025: results for Scotland - The Scottish Government",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3N2VWhUamo2NlhLNGhiR2g0Y0hUTXdwS0NsMU9mcHNlal9ZSmRod0QwbnBTSWJwVEt6RHJHbEhOSER1QkV2QnJydzJCQzFqUDZEVTViekpyeWxFTVg5TWwzTVNCX3VyN3BzT3JJRnNfLVJUM2VkeDdfQkhBMGV5VVRUakowZ3B3R0VlLWpiN2sxTXIxeEZYVElvTUxWMXZ3MmJwU2wwamFvRGJkamNHX1dkQ0VnOEY4?oc=5",
+      "description": "Innovation activity by sector - UK innovation survey 2025: results for Scotland The Scottish Government",
+      "pubDate": "Wed, 16 Sep 2026 07:00:00 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -290,17 +311,10 @@
     },
     {
       "source": "Salmonella Outbreaks",
-      "title": "Salmonella Outbreak Tied to Jalapeños Expands Downstream Recalls - Contagion Live",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWpGTWVSTkZCUXFuempMWlM5dC13V0Y1Ri1aU1VoRjFnNzFpcTNVclgyendZZjNTVTRxZWQtelRDM2dFSmt3bFpfeks4bUpZM1pUM2JTSE8xNVB4d19KYXp2QlRERFRhU0JubjRudmxWTFNjNXdUeF83TmYtak1kWlQweTZHT0xIeXc0a21CX2NTcTdnbEN5Qkpvc0puUzJa?oc=5",
-      "description": "Salmonella Outbreak Tied to Jalapeños Expands Downstream Recalls Contagion Live",
-      "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Dairy",
-      "title": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization - Dairynews.today",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTc3LVJURDJVWVNwbGpEYmM2Y0RRWEtjMlVlSlF2N0NZR2NxeHNhZHF2aUNidm01b25NbTFBQ2NUR1VJS3FBd0tGSGV0VzJjdVlIM2trWGJFeldjQlJ2cDF0MWRxQlNMS0hVa3NxMlFsT2ZFbGw1Sjh6OTJZVGE1QnFB?oc=5",
-      "description": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization Dairynews.today",
-      "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT"
+      "title": "Taylor Farms recalls salsa, guacamole on salmonella outbreak, intensifying food-safety fears - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWFJnNGUzeUlCdlUzOGNzdVY5M3k3SU9YdmRFUUFDdlYtb3V2LUo5VUlOMEVaZHhELVotZGVFWWxmNUZ6SGp2SU4tMGotS2xXV3JMdzZZRm5DaXNNeGxSMHBnWUZOX196WndVUE8wV3BRQ1Q1R2FmNHMycFc4ZTJiejRfZU9IcXY3LTdpTmNzSmZ6UnBPdDNMNDZJZTcyb19pNVpVOHd1SGM5Qks2UFFHbm1JYlpiYVZTenFSa3MtUXdIYzFVbGJ4a1pDeVVLSVpJMV9NY3BiZ3pHRnZfVE1R?oc=5",
+      "description": "Taylor Farms recalls salsa, guacamole on salmonella outbreak, intensifying food-safety fears Reuters",
+      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT"
     },
     {
       "source": "Food Safety UK & EU",
@@ -336,20 +350,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2c2aXN5bDk1MmttcTJ2bGJpM1pVMm5LdEJFeDNMd3JZeEc1U3JmNkN1aEl5cGlGcFppWERMYS1obHlkSGN2YlhGV0ZmZExqcXk2MXRQVWdIdng4QUZfTG8ydS05bnlJTWh5S2hMQklteHlEWmcwZ3JGTXozczkzb3JvdDRjR1N1cW56WVpGajJuOVF2UXpoS0dETFc1dzJ2R0J3SWJSZWhyNWVZcXU0?oc=5",
       "description": "Listeria Outbreak Linked to Soft Cheese Sickens 12 People, Kills 1 Infectious Disease Special Edition",
       "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Innovation & Research",
-      "title": "Pressure, Purpose, & Possibility - IFT.org",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTUo3RVhlX3dfRTlmMC1XbXJ5X2IzdW5rRlBBN0NXcWIxS1RPLU91RllrN0hMckNCVXJYaVRLME4wSU9xTnJCdHRfVUY5ZWdOdGM4MTdOLWtxQ3FTanBmWnVRRTFGMHBSdlgwSHNLUWhMdHNYZlNzQzF1TV9XZm9KNTl4QQ?oc=5",
-      "description": "Pressure, Purpose, & Possibility IFT.org",
-      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Dairy",
-      "title": "GEA unveils new KOB high-pressure homogenisers for production plants - Dairy Business Middle East & Africa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3ZPMDhsOFBadmdfRmtXa3ZlVmtKMXJwMEs4OTh6NFVrLW00c2NDY2pweHVOMW9VTVYwYnQ0MnN6ODBfSGVuRlhSTnQtMEtVMEtaOGhtWXVGVzRLV2RNNWhaQks3cF8yaWl5dFJLbXU2TTJOTnUzdHRaZWRHSUZsTGNoMlZnR190YW9NcVJtLXY3SmczbUtHSDRsbUpxYTUxN3NuZHFVZzVfRE5wbUE?oc=5",
-      "description": "GEA unveils new KOB high-pressure homogenisers for production plants Dairy Business Middle East & Africa",
-      "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
     }
   ]
 }
