@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-02T10:15:01.163934+00:00",
+  "updated": "2026-12-03T14:35:03.823892+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
+      "link": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed/",
+      "description": "The Food and Drug Administration is investigating a new outbreak of infections from E. coli&#xa0;O145:H28. As of Dec. 2, there were 35 confirmed patients. The FDA has not released any patient information, including their ages or where they live. The source of the pathogen has not yet",
+      "pubDate": "Thu, 03 Dec 2026 05:06:00 GMT"
+    },
     {
       "source": "Food Safety News",
       "title": "Scientific breakthrough could result in inexpensive Salmonella vaccine for chickens",
@@ -30,20 +37,6 @@
       "pubDate": "Tue, 01 Dec 2026 05:05:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "New CDC research shows almost 1 million illnesses a year come from animal contact",
-      "link": "https://www.foodsafetynews.com/2026/12/new-research-shows-almost-1-million-illnesses-a-year-come-from-animal-contact/",
-      "description": "A new study in CDC&#x2019;s journal Emerging Infectious Diseases,&#xa0; Estimated Illness Linked to Animal Contact for 7 Pathogens, United States, 2019 , updates the government&#x2019;s estimate of how many Americans get sick from touching animals or the places they live &#x2014; such as petting zoos.&#xa0;",
-      "pubDate": "Tue, 01 Dec 2026 05:04:00 GMT"
-    },
-    {
-      "source": "Quintus Technologies",
-      "title": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies - https://hrtoday.in/",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2Z6NlBodEh2S0hnR2hJa0pUV3c5OGtVdmJIbDREenJvS3VrVWU1bHBZazJ3aEplQjlhNnhqbFhScnhmcjFxY3ZmQkRaaXIzcEVYSGFIVVJLaG1hWDVNSGkxbFczWS1HTlJoVG1LZDVLb0NqaGFET19faHhHc0xMQTExZWRvN3ROVkpsbHVMXzBCSVg2WHl0Z0RpMmJYVTR2a0E?oc=5",
-      "description": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies https://hrtoday.in/",
-      "pubDate": "Sun, 29 Nov 2026 14:30:57 GMT"
-    },
-    {
       "source": "Food Safety UK & EU",
       "title": "Hotel Chocolat recalls popular Christmas chocolate boxes over salmonella fears - The Independent",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFdnZjRLVlpQMGVoaWMyeXpCRDZXV2pYR29NelN4el9wZWhnUnVya19LTmEzcjZlZHNDOHJqb19IV3h1Q1hiUjBMLTd3MG1sTGxQZm4wblAzWUZIZnN5MFJIM1BhY21Tbnl0SHRiNFNqZUZIaXo5S2lmNmNacHMwNkN0SHFoQ21lQ1VFNkpWM2dOMmZlV0hCMkZESjd1TUpBT1gwWg?oc=5",
@@ -63,6 +56,13 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0SlVsN1Z5dEpuOElERkFCZFNnYVNfUXRIdFdXcjZ6OXBEVkctdGlGWC01Vk5vbkJuXzZuN3RZZkZMYkxDUWFDSzBQV0VZaU1FWnBtZlVtVWZWVGNvM2F4RmF5aXhnTUlIY3M3ZmdsX2VJaXBZYXpTbkNhcw?oc=5",
       "description": "UH-mazing recipes: Chef Jason Peel’s grandma’s pork and winter squash soup University of Hawaii System",
       "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "source": "Quintus Technologies",
+      "title": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies - https://hrtoday.in/",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2Z6NlBodEh2S0hnR2hJa0pUV3c5OGtVdmJIbDREenJvS3VrVWU1bHBZazJ3aEplQjlhNnhqbFhScnhmcjFxY3ZmQkRaaXIzcEVYSGFIVVJLaG1hWDVNSGkxbFczWS1HTlJoVG1LZDVLb0NqaGFET19faHhHc0xMQTExZWRvN3ROVkpsbHVMXzBCSVg2WHl0Z0RpMmJYVTR2a0E?oc=5",
+      "description": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies https://hrtoday.in/",
+      "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
     },
     {
       "source": "Food Safety UK & EU",
@@ -107,6 +107,13 @@
       "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
     },
     {
+      "source": "HPP Soups & Meals",
+      "title": "The New York Times. . Chilly weather? We have options. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDloellyZWxnSjhKaWlKeFVSRnF2YjJ3N19ZN3pjZk1QZkIwN2l3SnFKWno3NWYtaXRnOUFnUGZwYV9jU0ptNkZMQ3l2SWRxNTd2UmV3djNVNUxiSS16dmstcGlyS2VWZWh4bkxGdkhwcmJiUW9JV0JpWEl0YjhOUQ?oc=5",
+      "description": "The New York Times. . Chilly weather? We have options. Facebook",
+      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
+    },
+    {
       "source": "HPP Innovation & Research",
       "title": "Innovative food processing technique boosts Nebraska companies, educational outreach - Nebraska Today",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSENlZnBvRnYycmFPODBIT18zbVdscWF4dFN4YW5paXhHRlNNT2dzdVlocjFnZTNQT3liVTFKWmdJcFE2ZEtaYkp0eXVPTTh6UDFKY3VmV0s0RkdDdnVvbzZFU2lsSXI0Q21Vc1BWZXFEb3YwWTVEWG5mVFh4R3V4WTM3aUl0MUhCNGdvZ01OVFRxOEhYNUoyY0ZQaHdSbHhDUDdNM1BIS09vaUNkR2E5Smpn?oc=5",
@@ -122,24 +129,10 @@
     },
     {
       "source": "HPP Soups & Meals",
-      "title": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s - KamCity",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSTF2bDhja01pVHFFNlZtNHRxZm5uN0lCaHlqdF94MVlOWEp1RmJtMi1fX2dDZ25vUktfRWEyNHZ2U2xIRFdyb2VFQW82T0VkeUxDSXAwdFpmNzdDdmpGWVJ6QjNjSzQ3OVh3MlQ2M3dfVWdrTnVoc0FraVNta2YzZDZNYkZFRzQ5V1R4TjhTenJ4cmtydFVwNTlrS1FueWlXM2VTcG5Ka3RBTWRydkJuRFhUTlplS21WRnBv?oc=5",
-      "description": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s KamCity",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Soups & Meals",
       "title": "Odysea expands into the ready meal category - Grocery Gazette",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajhFc1VuNkdQWUpIZ2lSU0REcU9ZSmVpbk1zZ2ZraG13WTFhek9EUnp6Y2pCMmhuRUlTSExORFp2N05rUFJETEF2VklfVFp4d1RiZ1hMbkx5dnVENXNqNUljb3JTNVdyNVUwUjRMcW5BQVp0amFscjdaMVNSMDZtY2hRdkxnaUdMWTQ2cEdDdDhGQQ?oc=5",
       "description": "Odysea expands into the ready meal category Grocery Gazette",
       "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "source": "HPP Innovation & Research",
-      "title": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow - Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUR5ampCdVZMeHN3bUJBczh3aHhXVnZoSGpDcU80LXBBaENzLWxHWTZLbVdQVWZuWHNXTkdqS1E2SFpfOWlYSXZNRFNqZG5PZkJNRk9nRDR6aGxJVF8xMUtZVnJTU2xfSVVzc2YyYUVJeWt0TEcxcmF0RzdZdENVN1dMOVRuYXJGNElQRWdtcXAyOWJDZVlsLW56ZW5NZXhsanpZZmVSQ1dPQ2pOdlMzZW9hNmRJSXlC?oc=5",
-      "description": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow Morning Ag Clips",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Healthcare & Medical",
@@ -182,6 +175,13 @@
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUNRendkLVI0c0stSU9aOHlFSUlVSGc0bDR6NkFjZ0QxQzJ6VENlN1FJTm1CZlV1U0Y4RGhLS2daODBIT2VxaEF3Rk13bDlUOVpHQ3MwYWhDUE9WMVdoUE01MUlZcEVOWnEzRi1USW9pVm9kSmhDT2RCV3NMTEhSa1RNVmtWRVpHNG1wZFBGS1g5LU5QajdzeVAxQjFzeHE0anRLOFByVm5IZDZ2SFQ4TzFDMGNVRURBaWlzbmRYNXNCMW5KOExJSnBFNkN3OTZnSTNHTlA3R2FJWFQ0a2wtMWdaTl9fUQ?oc=5",
       "description": "The Turmeric Co. brings HPP in-house with £3.6M investment Food Manufacture",
       "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "Purée Juice Bar Opens Thursday! - PoPville",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RVTdKX3VEbnd4dzZTbGFlQ2lMczIta1RzSkc1NXR1bzdFeEk0eTBVUll1Y2FSVWR5d3ZGVmlrZmctY0ROOTF2WkFSb1hyX0xPUmNldktIYV9yNlVRaUFpWGdKQ04wd0J0OHpQd0ktLWFaV0doUGZieg?oc=5",
+      "description": "Purée Juice Bar Opens Thursday! PoPville",
+      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "Quintus Technologies",
@@ -233,11 +233,11 @@
       "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT"
     },
     {
-      "source": "UK Food Industry",
-      "title": "UK Healthy Food Market Report Size, Share, Growth | Report, 2035 - Market Research Future",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMXJqWE5rYkZTNW9LZmVBbVFoYUNiYmkxVWEycjU1ak9uRGI0SWVTcTFtNEwtYVVPb1JQVEdIOXdWWnRkeHNvR0dfRlQzWHBGMGtMUkdaWVRzeVRDQTVGZW9SWV92MXVYWlVRendrbl9tNVpqSzhxOU4yRDhXZw?oc=5",
-      "description": "UK Healthy Food Market Report Size, Share, Growth | Report, 2035 Market Research Future",
-      "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT"
+      "source": "HPP Healthcare & Medical",
+      "title": "Mimicking Breastmilk Lipids: Programming Long-Term Health - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXdIOXc0OGVqRU00bm82MGRxa1RNZFA5Wm5xQ0JndmxJLVBSUUtjZFlJSXlyeldyTkpqd0J2VloyS01UVXVNd3NaRm1FLXBNaW16T2tlb0JYcmlSUDZvMDVSeDZIMEtmQlFSNmFpR3BPQy12RWZtV1M2Skw2MldKeEh1SEdETTQ4cTk3Q0h5ZnQwU3BwV1ZFZWROS0VPRldaQ1pBZWZ0WWQzZ2pVLVFQei1pOXJDaDlocGc?oc=5",
+      "description": "Mimicking Breastmilk Lipids: Programming Long-Term Health EMJ",
+      "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -303,6 +303,13 @@
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     },
     {
+      "source": "Food Safety UK & EU",
+      "title": "Salmonella outbreak: What we know so far - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40QjJzMnVNbF8yZ0JzVTJsdzdBYXhyVWt3NXd5WmVacWI4bjFoQnRXWGt1SXBaMzlpc0I4cEdscFNkenAtRGZ1MnFjVTk3MG1RMHpmQ0U3Y2lQUQ?oc=5",
+      "description": "Salmonella outbreak: What we know so far BBC",
+      "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
+    },
+    {
       "source": "Salmonella Outbreaks",
       "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
@@ -338,17 +345,10 @@
       "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT"
     },
     {
-      "source": "Salmonella Outbreaks",
-      "title": "More recalls as US faces several foodborne illness outbreaks - CIDRAP",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN3R5YlVOeElIRnBWNWRua3F4NUZXSEl6M3NMM1VXdjlSM0dNZVE4eXJMZmhHekV5MnFLUnM4Y2hONkFVN0JwWTJSSmVWbmlmQmJScWJFQUd4QzZYV191S0F6QUNBRlI2ZV8tc3JzcmYtUmcycEVpZ1YyMzcwREgxQVFaT2xMRVBycEpGcEZVa3JmU19Na01rUDlKVQ?oc=5",
-      "description": "More recalls as US faces several foodborne illness outbreaks CIDRAP",
-      "pubDate": "Thu, 13 Aug 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Dairy",
-      "title": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization - Dairynews.today",
+      "title": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization - Dairy News Today",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTc3LVJURDJVWVNwbGpEYmM2Y0RRWEtjMlVlSlF2N0NZR2NxeHNhZHF2aUNidm01b25NbTFBQ2NUR1VJS3FBd0tGSGV0VzJjdVlIM2trWGJFeldjQlJ2cDF0MWRxQlNMS0hVa3NxMlFsT2ZFbGw1Sjh6OTJZVGE1QnFB?oc=5",
-      "description": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization Dairynews.today",
+      "description": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization Dairy News Today",
       "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT"
     }
   ]
