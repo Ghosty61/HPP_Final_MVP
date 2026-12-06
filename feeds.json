@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T02:59:25.125021+00:00",
+  "updated": "2026-12-06T12:55:21.850480+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "Cheese recalled in Canada because of positive test for Listeria",
+      "link": "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria/",
+      "description": "Fleurs d&apos;ail - Unripened Firm Cheese - Garlic flower seasoning is being recalled in Canada because government testing found Listeria monocytogenes in the product. The Canadian Food Inspection Agency is warning consumers and retailers not to eat or sell the recalled cheese. The recalled cheese was distributed in Ontario and",
+      "pubDate": "Sun, 06 Dec 2026 03:41:07 GMT"
+    },
     {
       "source": "Food Safety News",
       "title": "Cakes recalled because of Listeria contamination",
@@ -30,27 +37,6 @@
       "pubDate": "Fri, 04 Dec 2026 05:03:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "New E. coli outbreak identified; investigations into other outbreaks closed",
-      "link": "https://www.foodsafetynews.com/2026/12/new-e-coli-outbreak-identified-investigations-into-other-outbreaks-closed/",
-      "description": "The Food and Drug Administration is investigating a new outbreak of infections from E. coli&#xa0;O145:H28. As of Dec. 2, there were 35 confirmed patients. The FDA has not released any patient information, including their ages or where they live. The source of the pathogen has not yet",
-      "pubDate": "Thu, 03 Dec 2026 05:06:00 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "Hotel Chocolat recalls popular Christmas chocolate boxes over salmonella fears - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFdnZjRLVlpQMGVoaWMyeXpCRDZXV2pYR29NelN4el9wZWhnUnVya19LTmEzcjZlZHNDOHJqb19IV3h1Q1hiUjBMLTd3MG1sTGxQZm4wblAzWUZIZnN5MFJIM1BhY21Tbnl0SHRiNFNqZUZIaXo5S2lmNmNacHMwNkN0SHFoQ21lQ1VFNkpWM2dOMmZlV0hCMkZESjd1TUpBT1gwWg?oc=5",
-      "description": "Hotel Chocolat recalls popular Christmas chocolate boxes over salmonella fears The Independent",
-      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "Hotel Chocolat salmonella recall – impact on UK cocoa and chocolate demand - CMB News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkd1eWduaDR4czhoanotZjFJNUtmSWd4andIRnNBSzFySG14NmtjQzZMWi1sRkNPYVpXTXliZGM3VUVnMXdDQllsZGZYYmdyZmxhZjJYU0t1TllnOF9GSjY4bGljdWRSdUlkbHhueGlyUjdSVnJwektuaURTOFhpTmZnN2tjOE02NC1BRTNPTDJKYnlteHd1Zk0wT2V3ZC1kZGc?oc=5",
-      "description": "Hotel Chocolat salmonella recall – impact on UK cocoa and chocolate demand CMB News",
-      "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT"
-    },
-    {
       "source": "UK HPP Industry",
       "title": "Thailand’s changing food industry – the opportunity for UK startups - Startups Magazine",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlpwMWpXQW9fYzcwdHRMaUU5NEFCNXplNmRkTmVIZmJpclB6S3Z1T1U5czd0ZUtRa1I2RjV1eERsMG84bW5MVS1Nb2tXNi11Yzd5UUJndXJjVlFJc2s4QWcxR1QwT0xSOUhKZVRGaTF6azVKdGh3dkd2b29hU0RRaXQtXy1jcFU0Z19XaWx0cjBueGdyRDZyODVwVQ?oc=5",
@@ -70,13 +56,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2Z6NlBodEh2S0hnR2hJa0pUV3c5OGtVdmJIbDREenJvS3VrVWU1bHBZazJ3aEplQjlhNnhqbFhScnhmcjFxY3ZmQkRaaXIzcEVYSGFIVVJLaG1hWDVNSGkxbFczWS1HTlJoVG1LZDVLb0NqaGFET19faHhHc0xMQTExZWRvN3ROVkpsbHVMXzBCSVg2WHl0Z0RpMmJYVTR2a0E?oc=5",
       "description": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies https://hrtoday.in/",
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "UK Salmonella outbreak captures public’s attention - Food Safety News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmtNOHFuZzltX3ByeUZublBoYW50Nk5xSV9xZUdHNzI1dmFMSjdseGgwWm0yWDR1bUJHQUhMUFFTZHJmeVFScEtNT0kzV2xnWGI1Mlp1bFJWMVp2OHp2MDAwVndfc19jZjdDVWZycmRxV0R1NG1rUVpGLW9IbTk4Y3BjQ0NnSE5EZVFSX3p2RU1NZDA?oc=5",
-      "description": "UK Salmonella outbreak captures public’s attention Food Safety News",
-      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "Quintus Technologies",
@@ -105,13 +84,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaExyNHUyeE9rM0ZPN2dtQk0yMzllUTFZQnBYMnE5SkxXZGpLVlZwTk54eWY2eFF6S3RZWFFUcUR1Yjk5WXVaUGRIQV8zN2d4Y2doUzNPM1RiVkxjdy0yNDExTV9pN1hybUpYbE1iSU5pcnlMcUN0TGZJTUZpc28yR2VEU1M0M0dGc0k2a2lUVjcwQS1OZlFB?oc=5",
       "description": "High Pressure Processing (HPP) Equipment Market Size, Share 2034 Fortune Business Insights",
       "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "source": "HPP Innovation & Research",
-      "title": "Innovative food processing technique boosts Nebraska companies, educational outreach - Nebraska Today",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSENlZnBvRnYycmFPODBIT18zbVdscWF4dFN4YW5paXhHRlNNT2dzdVlocjFnZTNQT3liVTFKWmdJcFE2ZEtaYkp0eXVPTTh6UDFKY3VmV0s0RkdDdnVvbzZFU2lsSXI0Q21Vc1BWZXFEb3YwWTVEWG5mVFh4R3V4WTM3aUl0MUhCNGdvZ01OVFRxOEhYNUoyY0ZQaHdSbHhDUDdNM1BIS09vaUNkR2E5Smpn?oc=5",
-      "description": "Innovative food processing technique boosts Nebraska companies, educational outreach Nebraska Today",
-      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Equipment & Machines",
@@ -163,13 +135,6 @@
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "Food Safety UK & EU",
-      "title": "The Food Standards Agency calls on businesses to withdraw and recall eggs from one Ukrainian food business as investigations find Salmonella Enteritidis contamination - GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQemZHdy1tSS1LbW9YaEN4Y1l3NnVOZ25xLXZReWVxLVRsckJpSzZKam1MR0N6U25IaXZwRzBNRGpGbjBEeEg5U0dlRFlNOVF3M3NxdGprM1VJQXR2N1RHS2NNM1FIVjVmZkRjVGJKejVkbURCWDYxc2ppUTNFelc0MzlMMjdVVVNnY3R6TkVFcmlxOEtHWHR2ejFYd1F5ZkUwTnVYZkNBNGpuaWxzNUdQdHZzZFJwd3BwMGpWejFqeGtybDZaN2N1TUw1UXRXZmQwVUhjOEVZbFQ4STM3enl5ZS0tcGx3ZGxuZXgwME1xN2c0SVRyUHN1QlRwZFBNSVlGN0lOMVNvaFVJSXhnc1JfSkZQTQ?oc=5",
-      "description": "The Food Standards Agency calls on businesses to withdraw and recall eggs from one Ukrainian food business as investigations find Salmonella Enteritidis contamination GOV.UK",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "UK HPP Industry",
       "title": "The Turmeric Co. brings HPP in-house with £3.6M investment - Food Manufacture",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUNRendkLVI0c0stSU9aOHlFSUlVSGc0bDR6NkFjZ0QxQzJ6VENlN1FJTm1CZlV1U0Y4RGhLS2daODBIT2VxaEF3Rk13bDlUOVpHQ3MwYWhDUE9WMVdoUE01MUlZcEVOWnEzRi1USW9pVm9kSmhDT2RCV3NMTEhSa1RNVmtWRVpHNG1wZFBGS1g5LU5QajdzeVAxQjFzeHE0anRLOFByVm5IZDZ2SFQ4TzFDMGNVRURBaWlzbmRYNXNCMW5KOExJSnBFNkN3OTZnSTNHTlA3R2FJWFQ0a2wtMWdaTl9fUQ?oc=5",
@@ -205,6 +170,13 @@
       "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
+      "source": "HPP Dairy",
+      "title": "Engineered Cheese Starter Culture Wipes Out the Microbe Behind Costly Blowing Defects - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ29Ubnk4RkVTMFpPd1N2aW1kaDNGdzNIN3BMREJxenhteFRZM2xQRlplTm9xRHp0TVFRWnhGTzlwYlZyTm1oN2FnaHdleTA2UjdpOVd5WDdHM0dRNUhTYkYtd1JYbHlyUkRabWZ4bGwxeWtPX091MktsMmdMX0ZBa1RnbDBoNkw2LVVrN1VsU1BJZ1Y4UGxzOTE5dS1aT1l5c1I0WV93ZTFMMWVqNS1B?oc=5",
+      "description": "Engineered Cheese Starter Culture Wipes Out the Microbe Behind Costly Blowing Defects Bioengineer.org",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+    },
+    {
       "source": "HPP Healthcare & Medical",
       "title": "Study Identifies High-Pressure Processing Parameters for Effective Pathogen Reduction in Raw Chicken - Food Safety Magazine",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzhlMUlKTzNoNGdhU3lmdzg5Q3BENFhqM0ZNbkhFWXJoSnFfelFWUTczQUphVUI5bHBzbElrZWJsU0VseFVLY3ZwU3Z5RjZVMWVFQ3F1Yk5RclRMR1F5T0xMWjg0M2FLSGxlNUV4SjJQLTNJdDlQZEtwTHUxQnR5UHhGQ0NLeDI1R01JLXc3Q0pMRWl3V041Y3JSM3dvU1lJbE1LQVplT3AwVjhrQkxrcC1tMmt5NWlwTkVGM2tidzFYQjhpbklxYTBnSTlJMGVZZXZMbVJSeWpWRnc?oc=5",
@@ -216,13 +188,6 @@
       "title": "HPP workshop highlights technology benefits for pet food processing - Pet Food Processing",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZBSDBXbzgtSFZMdC1pR3pKQkMzRzM5RVNPYnpqby1vSTJobDJYaDBMaExaNWdOQmpveWxnVDlDMjA5eGFKQy1fMEl6MVJ0ME9XaHNiT3J5RWIzWG0xdm1KV25Mb1RYZmNWRmlaeGEzb2NDQzRzMHlwSmYyRDRNM3kzVUdJVTRrNUlid0hURTF1blVxaFdYa0tNZ3B0U2ZnMV95Um9WYnRwVTVxQ1h4d3ljR3ZxbmM?oc=5",
       "description": "HPP workshop highlights technology benefits for pet food processing Pet Food Processing",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "source": "UK Food Industry",
-      "title": "Multivac UK to open new CX and innovation centre in Manchester - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmc2cnZsZzY5X0VacGx5ZjQ2VF9jMFBzQ3ExVkhYMVhJd0t2ZlppYlZ1dDBnaG1UTGdkeDVDUmRNaXhsOGtYejV6c1VvRkcxYkZPMUxVM3NSLWNseHBYc3UxVUJxT08tc3A3Wm5BMzdtb0JUTVJJN0R0TFNQMlVrZkRPamo2U1VVaC1FX2J6OHBnYUhKOGhsRUhjZlFQVEZZTDgwbThwQ0VldzQxQjA1eEN0Q0FWQ3VsSms3R2ZHNklzMGhoNmM0?oc=5",
-      "description": "Multivac UK to open new CX and innovation centre in Manchester Food Manufacture",
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
@@ -296,20 +261,6 @@
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
-      "source": "EU HPP & Food Tech",
-      "title": "Fruit juices Made in Italy: quality and innovation - greatitalianfoodtrade.it",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHBnZFo0blBzcVd1bUs4bW1jNzd0STRJRUpjamVkRGtycG0yLW5FbS1ZRUlERTZPakFodURrQWtiSWEwTW9wTUY1WUJHZmRsWUd3aHpmbWFDZGJ4Um1LM0VidjlYVXNGZmdVSkh1ejk4OHU4aDNGQzM2T0lISnBqRDRIOWJSeUU?oc=5",
-      "description": "Fruit juices Made in Italy: quality and innovation greatitalianfoodtrade.it",
-      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "Food Fact Check: Can you get salmonella from eggs? What you need to know. - GOV.UK blogs",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmNwbkxtUXo5QVNIemI0M1E3M2p2bEtaVlhVS0RheWNnR21DWGMyNm1kWkZ1S3FJTnRES1UyMDdZWlZaQTlOTXUxSFdSTEJWQ0NCY2Q5MGJxTXE2SVBhYXhJYTh2cVVoZDZ5a216UUJRLXlSZk5nYU5FT0NyZ1NUYnRYXzFWSzFrRnhXRjM2OWpydDZXa0kwOW5wT2VOT21iWHc3cHJ6RGtIQ00?oc=5",
-      "description": "Food Fact Check: Can you get salmonella from eggs? What you need to know. GOV.UK blogs",
-      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT"
-    },
-    {
       "source": "Hiperbaric",
       "title": "Hiperbaric and Oklahoma State University to Host HPP Protein Workshop - Quality Assurance & Food Safety",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1REYUFGWjd2S3ZQWEJWcE00dFNDM2xOSlQzbnNzb01HbUJ5VV8wT2dPWDh6MlRsTmZMbEhzQkhiZ1JkMG1uamQtWktHMDN0WjlqWjVzUm1jd0lyUWxPd1VrVVZNZWt6dXpZYmZFZTNkLTlTTkJZeTlvVzI2SVNFSzY3RUQ4Sk5sODZNaV8xTmtla3pOMWhhNG9VYUdtRExDWkk3RU1HMXptYUhzWUpDYg?oc=5",
@@ -350,6 +301,55 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWFJnNGUzeUlCdlUzOGNzdVY5M3k3SU9YdmRFUUFDdlYtb3V2LUo5VUlOMEVaZHhELVotZGVFWWxmNUZ6SGp2SU4tMGotS2xXV3JMdzZZRm5DaXNNeGxSMHBnWUZOX196WndVUE8wV3BRQ1Q1R2FmNHMycFc4ZTJiejRfZU9IcXY3LTdpTmNzSmZ6UnBPdDNMNDZJZTcyb19pNVpVOHd1SGM5Qks2UFFHbm1JYlpiYVZTenFSa3MtUXdIYzFVbGJ4a1pDeVVLSVpJMV9NY3BiZ3pHRnZfVE1R?oc=5",
       "description": "Taylor Farms recalls salsa, guacamole on salmonella outbreak, intensifying food-safety fears Reuters",
       "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB - LBB - Little Black Book",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXI5UUFKbXE3bE85TmZJeU0yQ0dWQ2RHWFBEWjZOLWxjN1RyUGdaazhLMUJKYTV4alNvN1hPbkVhWGNkeGFIWVVFU3dMSXlxempjSkFrcDJINktoX3ZKeUtQc2RYMFNwZXZzaC10NTJBSnNaZEJudGtGOTRJTGpNRXVWemprdnV1?oc=5",
+      "description": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB LBB - Little Black Book",
+      "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Hiperbaric",
+      "title": "TTT Group installs Hiperbaric HIP system to boost mechanical performance of aerospace and oil & gas parts - TCT Magazine",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM29NRXg0WXVha25KbzRLcm9zV0dRUG81ZVhpaGllbzdRR0FyVm1uVDBtVTZkR01tR1VKck56c2xxSC0yRDB1bUsyajAyd19Eb1I4UWRtY0VMVU9VNFlrWGJDSzdDQms0T0VwbE04WWl1V2k5b3cxZmVCSXZPUlg3OTI5Uzh1b2ZPRUhhZ0t6ckhqdHhhQVhfdzVJaVI1dEUtRy1OZERuMGwzY3RUdTc0UUZadFRKVU1JRmFWQVFwZHg3UWc0U3drMUVvZmY?oc=5",
+      "description": "TTT Group installs Hiperbaric HIP system to boost mechanical performance of aerospace and oil & gas parts TCT Magazine",
+      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "EU HPP & Food Tech",
+      "title": "Shifting weather patterns drive 55% of Europe's summer drought trend, study finds - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5MkktUXhhUUxqRm1RZl9UbVlPazNmRmVSVUZMZnF1SExDRU43cXQta2hiZERhdURNWDQ2YWphVTM2WVg2dlJMRjQ4UG5NZUg3czRHUnBodEZySTczdHBJME0zOUJQMEV2NmNSaWtwUC0xWEtsQXF5NzN5d2U2Zm8?oc=5",
+      "description": "Shifting weather patterns drive 55% of Europe's summer drought trend, study finds Phys.org",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Dairy",
+      "title": "GEA unveils new KOB high-pressure homogenisers for production plants - Dairy Business Middle East & Africa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3ZPMDhsOFBadmdfRmtXa3ZlVmtKMXJwMEs4OTh6NFVrLW00c2NDY2pweHVOMW9VTVYwYnQ0MnN6ODBfSGVuRlhSTnQtMEtVMEtaOGhtWXVGVzRLV2RNNWhaQks3cF8yaWl5dFJLbXU2TTJOTnUzdHRaZWRHSUZsTGNoMlZnR190YW9NcVJtLXY3SmczbUtHSDRsbUpxYTUxN3NuZHFVZzVfRE5wbUE?oc=5",
+      "description": "GEA unveils new KOB high-pressure homogenisers for production plants Dairy Business Middle East & Africa",
+      "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Seafood",
+      "title": "High-pressure ammonia removed from seafood processing plant in Tiruvallur - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemNXR0FXdDA5Tk5tMnJRQXRmTUhoLTVhQ2w1R0hxNVVHcHlwYzFGeTRtYVNrZUhVVS04UUVIeVFVdmptRTZHMjF3bDlENDhrZi1lTW8yWENHOGRZcTd1U2pmZ0xhbUdsTGdFNmRXemdkMmljWk5pY2Rpb2Npd3FtMWNPd2x0ZlJnRVFJazBXeGZHbzl2VjNoVHRDbTgyQVBTeUVUaGlCb1NPUmRrck5OUmZmSkVYS2s5dGhvcnNBX0JmZHVFUXc1NE8ta2pzUGFkelHSAd8BQVVfeXFMTUJLUG9hUFFhQXAxU1J5eVQ3Z25GUzdlRVJKV2hXdEN6bURrdXNWaVdnVzI4c3BDUXZacEwxcTkwRlhuRTRhYVBSOUNsVEwzMVB2d2pwOFhYNDhJNUc0TFE1Y3R4Q2lhU2Jzal9aMHMyOHBKN2MxZl8wMHNadUItaDNEdjJFMW02WXRzanhIWF9LaFd3dVpFWTl2SlpvVE1pS00yb09QLTZPNVJSTWRsUXg3UUtkLVdLd2JNbUdBV053Sk94cjItcHEzU2R6X0prWjY5YVJNck8tR1F6YzVXNA?oc=5",
+      "description": "High-pressure ammonia removed from seafood processing plant in Tiruvallur The New Indian Express",
+      "pubDate": "Sun, 05 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Listeria Outbreaks",
+      "title": "Soft Cheese Recall Expands for Potential Listeria Contamination Causing Deadly Multi-State Outbreak - People.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm9KbnBnUTBZSDNhVTVDLUNzX3RJM3F4V292aGgyVnV3VkNMT3lnemVMemwwSGlMdUFOR1ZmQWpUaFZxcDRCMzlQa19OMVUxTWN3YlFyZ0ZZR25LZHI1N0pROWVGZnByRXNZMG1hNFZHeGI4ZjJTVDctRUgtRUFFVUM1NXM1Mm50V2NxOHZR?oc=5",
+      "description": "Soft Cheese Recall Expands for Potential Listeria Contamination Causing Deadly Multi-State Outbreak People.com",
+      "pubDate": "Thu, 02 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Healthcare & Medical",
+      "title": "Food as Medicine Market Size, Share, Growth, and Forecast - 2031 - MarketsandMarkets",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWlsbklJLW04MHdCUjlnVks1bVNHQXdkZ04tRUdiRGtJN3JGcmIySkVZZHlPaGdhdkpKNHhOYTBVcTZqM19IY2E1WE9BTE1rdVJQanB3bVJLNHR1ajRMZUNWZTlGVURFYi1BTHdEd0xaSE02NEdsVFhrMjVJcjNGOEw1MWhtSEZqQ1lLeHVFMA?oc=5",
+      "description": "Food as Medicine Market Size, Share, Growth, and Forecast - 2031 MarketsandMarkets",
+      "pubDate": "Tue, 30 Jun 2026 08:46:22 GMT"
     }
   ]
 }
