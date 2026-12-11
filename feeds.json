@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T01:09:41.152185+00:00",
+  "updated": "2026-12-11T17:42:56.606866+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "FDA posts outbreak report, redacts names of companies involved",
+      "link": "https://www.foodsafetynews.com/2026/12/fda-posts-outbreak-report-redacts-names-of-companies-involved/",
+      "description": "The FDA posted a link to an outbreak report a day after it said the link was live. The report covers an outbreak traced to sprouts but the names of key companies have been redacted. The Executive Summary for the alfalfa sprout outbreak is a&#xa0; one-page abstract .&#xa0;",
+      "pubDate": "Fri, 11 Dec 2026 05:03:00 GMT"
+    },
+    {
+      "source": "Food Safety News",
+      "title": "EU reports rise in Campylobacter and E. coli infections",
+      "link": "https://www.foodsafetynews.com/2026/12/eu-reports-rise-in-campylobacter-and-e-coli-infections/",
+      "description": "Salmonella cases declined while Listeria reports stayed around the same level",
+      "pubDate": "Fri, 11 Dec 2026 05:01:00 GMT"
+    },
     {
       "source": "Food Safety News",
       "title": "FDA fails to post link to outbreak Executive Summary",
@@ -28,34 +42,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGJZTFpsckZOU3ROTVpDQk1Ld3dpTFJEd2tqeGJqeGN1VTJ3U2dlRVZ1WHFMeTRsZHN4WlFTNE5kYl90bFdIX183S2doQmdwSktUX0RhVHQ0VEZMTUhZNHplcnEwaEpiOUhaOVFsTzc5SFh6cWNzSkNfOHNnWWlvbVhRX3dleFByMmxXUWYtQ2pOaU1GUXhnUEFR?oc=5",
       "description": "More patients identified in outbreak from oysters distributed to 16 states Food Safety News",
       "pubDate": "Tue, 08 Dec 2026 05:07:42 GMT"
-    },
-    {
-      "source": "Food Safety News",
-      "title": "UKHSA silent on E. coli outbreak details",
-      "link": "https://www.foodsafetynews.com/2026/12/ukhsa-silent-on-e-coli-outbreak-details/",
-      "description": "Health officials have refused to release details about an E. coli outbreak in the United Kingdom that occurred this summer. Between June and October 2026, the UK Health Security Agency (UKHSA) recorded a national outbreak of Shiga-toxin producing E. coli (STEC) O157. UKHSA, the Food Standards Agency (FSA), local",
-      "pubDate": "Tue, 08 Dec 2026 05:05:00 GMT"
-    },
-    {
-      "source": "Food Safety News",
-      "title": "More patients identified in outbreak from oysters distributed to 16 states",
-      "link": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
-      "description": "More patients have been confirmed in a Salmonella outbreak traced to oysters from the Little Wicomico River or Little Wicomico River, Lower. Little Wicomico Oyster Company in Virginia. The implicated oysters were distributed to 16 states and may have been distributed to other states. They have been recalled. As of",
-      "pubDate": "Tue, 08 Dec 2026 05:03:00 GMT"
-    },
-    {
-      "source": "Listeria Outbreaks",
-      "title": "Food recalls to watch right now: Updated Dec. 2026 - Center for Science in the Public Interest",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDJhUkplOGNKM2xaSFVodTVUdkUxd2xyZnRaY0hYYnBzbUJEN0N5SE9kVzFGckdMMU9nZXNJRmdZQUFyTWV4MnQ2TXdudkNkLU5LZDR6aGtKNTJSM3VSUGphYTdZMTBTVHhnTTVNWWExdlBPanFqX3VYTjQwTV85elpn?oc=5",
-      "description": "Food recalls to watch right now: Updated Dec. 2026 Center for Science in the Public Interest",
-      "pubDate": "Thu, 03 Dec 2026 14:54:58 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "Hotel Chocolat recalls Christmas chocolate boxes over salmonella fears - Grocery Gazette",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXI3emlLOGRqTHpERF9qUmlxRE4wSEN3QjRTZHFyOW9ERXNDYmtPc1diV1VwU3pvLTJudWQyRmd0a29vbkdOOXNROUdVeFNpX0xkMFg3TFRVLVNnTldHT01RY0FIVFAtR2xlRnFONDJWVGhISjd2RThuTGFZVWx1UlIzMmVBSzdwOFlGSlZDa2J2d19hSVFKc0VmQm9oeFpZYS1jVW85N2ZYYWpOTTBDRmhtRERmdw?oc=5",
-      "description": "Hotel Chocolat recalls Christmas chocolate boxes over salmonella fears Grocery Gazette",
-      "pubDate": "Mon, 23 Nov 2026 08:26:11 GMT"
     },
     {
       "source": "Food Safety UK & EU",
@@ -86,25 +72,11 @@
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
     },
     {
-      "source": "Food Safety UK & EU",
-      "title": "UK Salmonella outbreak captures public’s attention - Food Safety News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmtNOHFuZzltX3ByeUZublBoYW50Nk5xSV9xZUdHNzI1dmFMSjdseGgwWm0yWDR1bUJHQUhMUFFTZHJmeVFScEtNT0kzV2xnWGI1Mlp1bFJWMVp2OHp2MDAwVndfc19jZjdDVWZycmRxV0R1NG1rUVpGLW9IbTk4Y3BjQ0NnSE5EZVFSX3p2RU1NZDA?oc=5",
-      "description": "UK Salmonella outbreak captures public’s attention Food Safety News",
-      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT"
-    },
-    {
       "source": "Quintus Technologies",
       "title": "Quintus Technologies Appoints Maria Samuelsson as Chief Human Resources Officer - https://hrtoday.in/",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG1MSGV1Tkw5X3B1cUtBR2JibmYteW1OVXZFbUp2REpmTEFZZ3RTVk1wYjNNcDRtUzJQZ2w1MlhMamJwQkZSM0FkdVVYRlJ4WkNnOWhGZGlKUlEtNUxHUlJnZ1BXWHpTOWhCU3VSQXU0bWU1a0lfYXdqR2poeUIwRks2Z2tEa3FiVUZJb2o2QlpRdFRfNlZQT252WTh6UHFs?oc=5",
       "description": "Quintus Technologies Appoints Maria Samuelsson as Chief Human Resources Officer https://hrtoday.in/",
       "pubDate": "Thu, 05 Nov 2026 19:35:06 GMT"
-    },
-    {
-      "source": "Listeria Outbreaks",
-      "title": "Seafood Recall Update as FDA Sets Most Serious Risk Level Over Listeria - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlZpMEVpOXR4clM4S3YzaDhPNE84Q3B2Y2R6MkpjWXRxM2t6U3JMZ2o0eUJ0MFBodVZFbG55UTFOekUtVmlXUldWOWlZRlo1YXZJTGlRWTVKN3Z6UDdoT1doVkR2elhNcDljWWtiMU5raGFFcWx6WGs0cnJxbkFUWjBJVnlpbFhWQ0t3cV9YR1FoYW1RYTBYS0s0UDZsc0dDWDhGRENFZWk?oc=5",
-      "description": "Seafood Recall Update as FDA Sets Most Serious Risk Level Over Listeria Newsweek",
-      "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "Salmonella Outbreaks",
@@ -129,10 +101,10 @@
     },
     {
       "source": "HPP Soups & Meals",
-      "title": "Odysea expands into the ready meal category - Grocery Gazette",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajhFc1VuNkdQWUpIZ2lSU0REcU9ZSmVpbk1zZ2ZraG13WTFhek9EUnp6Y2pCMmhuRUlTSExORFp2N05rUFJETEF2VklfVFp4d1RiZ1hMbkx5dnVENXNqNUljb3JTNVdyNVUwUjRMcW5BQVp0amFscjdaMVNSMDZtY2hRdkxnaUdMWTQ2cEdDdDhGQQ?oc=5",
-      "description": "Odysea expands into the ready meal category Grocery Gazette",
-      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT"
+      "title": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s - KamCity",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSTF2bDhja01pVHFFNlZtNHRxZm5uN0lCaHlqdF94MVlOWEp1RmJtMi1fX2dDZ25vUktfRWEyNHZ2U2xIRFdyb2VFQW82T0VkeUxDSXAwdFpmNzdDdmpGWVJ6QjNjSzQ3OVh3MlQ2M3dfVWdrTnVoc0FraVNta2YzZDZNYkZFRzQ5V1R4TjhTenJ4cmtydFVwNTlrS1FueWlXM2VTcG5Ka3RBTWRydkJuRFhUTlplS21WRnBv?oc=5",
+      "description": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s KamCity",
+      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Healthcare & Medical",
@@ -247,13 +219,6 @@
       "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "Clover Hill Dairy Requesón Listeria Outbreak Is Over: 15 Sick, 14 Hospitalized, 1 Dead in Four States - Marler Clark",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ1Z4SVMzMTdnajR4RU1sNm92UjNCNnV3SlA4T1NEVG9YSTFna1BpOE0zVGxxLWV1cjd5NENTY19VNEpYaUo5TkNuQ0NjaEZncDV4UmV0aE54R2hLWUZBWk4wQ1FVdG1DWjhvZjA2bWV3UjJXTXBpcjQzSUVlT2w0RDJlM1g4c3VWbzVXbTZaMmpzOHhyNldUT1RtLTEzMW9QYjlscy14Y2FwZ0xIcDJva0g5bU9oZkRLeXJVX0pPZm9yLVFJYnhobVFXRURtZnM?oc=5",
-      "description": "Clover Hill Dairy Requesón Listeria Outbreak Is Over: 15 Sick, 14 Hospitalized, 1 Dead in Four States Marler Clark",
-      "pubDate": "Sat, 05 Sep 2026 07:00:00 GMT"
-    },
-    {
       "source": "Hiperbaric",
       "title": "Oklahoma State FAPC Gives Food Industry Professionals a Hands-On Look at HPP Technology - Food Safety Magazine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHZJOGYwRElTT3pBTFRha2VmNjU0V2FLLWZFTWNHWGp5TXN0SzltalQ5NEtEcjZHcVJGbGh1S19JYzhZWGV1U2traVpWNmRGOUMxVmtKQy1wdjk4U2JPWGtLTzZiT0dyTzVfRmt6ZzlnWnhPTDJNTXJNSFpGLVFlaXZzMGpYTXpON2NYbWF2dm9ESUZxd2dNXzdHQ182Q2RCMHptM1dDaGJjbF9MS243QW1NQWZNN0Jmc18weEdMODA2WUxvLXVtU093?oc=5",
@@ -303,10 +268,24 @@
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     },
     {
+      "source": "Food Safety UK & EU",
+      "title": "Salmonella outbreak: What we know so far - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40QjJzMnVNbF8yZ0JzVTJsdzdBYXhyVWt3NXd5WmVacWI4bjFoQnRXWGt1SXBaMzlpc0I4cEdscFNkenAtRGZ1MnFjVTk3MG1RMHpmQ0U3Y2lQUQ?oc=5",
+      "description": "Salmonella outbreak: What we know so far BBC",
+      "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
+    },
+    {
       "source": "Salmonella Outbreaks",
       "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
       "description": "Investigation Update: Salmonella Outbreak, August 2026 Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Food Safety UK & EU",
+      "title": "US dog food brands issue urgent recall over salmonella and metal contamination - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFUwQVFZc0FuMHRIQnZWUWFEZzBxYkJrUWdMcjlGdGpTWm02Q3U4NDBYaEtWLXRyQ1pnYkc3LXhxeHEza3JkX2R3MWNrMmRBcGlYUWRQaVROdEYtdjBsd1BfRlcyMFlEa2RVR1NBOWg4XzVFOWZMaGtfZHMzWF9rbGY1S1l0ekREMXV0RHh1WXBXZTRwWU9hQ2lmVWx5VURsTlhHbzBuMk5HV1JTOTJaRmY3dlUyZw?oc=5",
+      "description": "US dog food brands issue urgent recall over salmonella and metal contamination The Independent",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
@@ -350,6 +329,27 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDBoRW1EZEpqYmQ5Sm9XLVRycFVJN2gzSDNiTkNWX0taRUhvcTlIZlo4UUlvc2tUeldqZ3ZDUEw4bFpLcl9jbW10ZV9DYVpnc1daWS0tc2VyZ0sxSWxDN1llX1J0TGJ1ZUJOVjhVdHViRmg2WDRHRzJTU1Z4UnN3YnpoMkxsWENSblZZV3cwSFJwY1NyQWNGQmxPU190dw?oc=5",
       "description": "Ross Introduces 250-Gallon Retention Mixers for High-Pressure Processing Nutritional Outlook",
       "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB - LBB - Little Black Book",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXI5UUFKbXE3bE85TmZJeU0yQ0dWQ2RHWFBEWjZOLWxjN1RyUGdaazhLMUJKYTV4alNvN1hPbkVhWGNkeGFIWVVFU3dMSXlxempjSkFrcDJINktoX3ZKeUtQc2RYMFNwZXZzaC10NTJBSnNaZEJudGtGOTRJTGpNRXVWemprdnV1?oc=5",
+      "description": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB LBB - Little Black Book",
+      "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Hiperbaric",
+      "title": "TTT Group installs Hiperbaric HIP system to boost mechanical performance of aerospace and oil & gas parts - TCT Magazine",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM29NRXg0WXVha25KbzRLcm9zV0dRUG81ZVhpaGllbzdRR0FyVm1uVDBtVTZkR01tR1VKck56c2xxSC0yRDB1bUsyajAyd19Eb1I4UWRtY0VMVU9VNFlrWGJDSzdDQms0T0VwbE04WWl1V2k5b3cxZmVCSXZPUlg3OTI5Uzh1b2ZPRUhhZ0t6ckhqdHhhQVhfdzVJaVI1dEUtRy1OZERuMGwzY3RUdTc0UUZadFRKVU1JRmFWQVFwZHg3UWc0U3drMUVvZmY?oc=5",
+      "description": "TTT Group installs Hiperbaric HIP system to boost mechanical performance of aerospace and oil & gas parts TCT Magazine",
+      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "EU HPP & Food Tech",
+      "title": "The EU tightens controls on Listeria, presents the food industry with new challenges - FoodBev Media",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdFBHSGtUQzUwd29fU2Mxa2xzWVNwYTJMeEVldnVlS3Y5dU5nT3MxSEtCRDE3QS1EWXBHcXFfZXRFMkdmeHNRaXg3OUJFWjA5cTh4Y0VncDRJUDI2ZzE1RDFHWU5qVHFSd3l0aV9Sc1VWMnp2bC1veDJ5Ylp6dUtXQ0lqWWZmR1hCX1ZMSE9sNi1maFdTdHFvSmVmc1BUWmxGVTNiOHg0WnpuRi04SnhqRlBxZVh3QQ?oc=5",
+      "description": "The EU tightens controls on Listeria, presents the food industry with new challenges FoodBev Media",
+      "pubDate": "Fri, 17 Jul 2026 07:00:00 GMT"
     }
   ]
 }
