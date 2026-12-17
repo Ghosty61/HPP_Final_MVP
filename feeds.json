@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:29:43.983580+00:00",
+  "updated": "2026-12-17T18:50:56.643237+00:00",
   "articles": [
     {
       "source": "Food Safety News",
@@ -44,6 +44,13 @@
       "pubDate": "Wed, 16 Dec 2026 16:58:49 GMT"
     },
     {
+      "source": "Quintus Technologies",
+      "title": "Quintus Technologies expands Swedish HQ to support growing global demand - Metal Additive Manufacturing magazine",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWZ1OHktYlRhd1c3V3hBZXNUaldWd2dCcVd3MkRKLU5rZ1R6dXJwR3F0Mlh5dkVlNzlTdnlxVW8tNWRFNWtjemQ2dDBFUzVVZjJmS1hvWEZlcUVIajRSWXA0czhEakZpU01FVTJ2aGhOX3FlMXQ5M0xjaDMySmRxaHhEb1F3UFE2c0t2QXRHbm1ZTjBBVmRnZXJ2UGQ2Yk0?oc=5",
+      "description": "Quintus Technologies expands Swedish HQ to support growing global demand Metal Additive Manufacturing magazine",
+      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT"
+    },
+    {
       "source": "Food Safety News",
       "title": "Publisher's Platform: Are they the same outbreak? Somebody knows the serotype, but FDA, CDC and Massachusetts have not said",
       "link": "https://www.foodsafetynews.com/2026/12/publishers-platform-are-they-the-same-outbreak-somebody-knows-the-serotype-but-fda-cdc-and-massachusetts-have-not-said/",
@@ -86,13 +93,6 @@
       "pubDate": "Sun, 13 Dec 2026 20:42:23 GMT"
     },
     {
-      "source": "HPP Healthcare & Medical",
-      "title": "Dairy ingredients and alternatives market to reach US$148.6B by 2030 - BCC Research reports - Food Business Middle East & Africa",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDZMbWcwLW1YVWZTTjVfYnUxUlVxZU02b1NsaER5RF80T1pnTlNxMUNiWmZvWmFrYlQtd21IRXJJblFhajFSTjVlYk1WSXFZTy1WMWlZRXVNQ3lYUjBadkdMTU51QVhWUFRxemV4el9uSkdWbnVwbWh5WVl6SUpuN2huRnNMUlNGcUl0SjhhMVRDMUZraTJNWXZwMWVFVktSblRtbnR5U2ZGTWZJVVBpeDM0SG5zU3py?oc=5",
-      "description": "Dairy ingredients and alternatives market to reach US$148.6B by 2030 - BCC Research reports Food Business Middle East & Africa",
-      "pubDate": "Sun, 13 Dec 2026 10:51:19 GMT"
-    },
-    {
       "source": "Listeria Outbreaks",
       "title": "A summer of recalls exposes holes in the nation’s food safety net - Jacksonville Journal-Courier",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODJSSkZzUjR5WHNMUnRCMjNKRUhIcHlNYzV2Njk3dzl3d2hsRW9GWTl5cU9MV0h2djZtaFZObDN5cVlXQzdZczlRNDQyUzJwTFBXN19JYVA0UkhXbzE4RWFUNkF1Y2hzM2J0V0xQWTEtS1I0LWJvc0VfaHlkbDJHdFpjX3NwNnVnSUFVUWcyVW5YdTgxcEZQNENmeTRoeUt6N2dkSHhvNjFqdHVSTlE?oc=5",
@@ -105,6 +105,20 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zdi1XZlpybnBBZjdsWXNBcExkQUtzdHlTbTVEcVlQci01aktnN0JkemlXNTFXUmNkWGpoSGNRZWsxa0xpMmNNTF81b29zMHk5X3NfdXlJVE43RDlYM05MVTB3?oc=5",
       "description": "Avocado Processing Market Share & Industry Analysis | 2035 IMARC Group",
       "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "Food Safety UK & EU",
+      "title": "Hotel Chocolat withdraws popular Christmas boxes over Salmonella risk - Food Manufacture",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmVjSVduVFRWWjdXbE9oSjFmRHNQbnFOaExnemtYV0djV2o2aDNNdlltWUZUOHFxR3dncEw5RXFSbHdzb2p5Y0QwaEZFWXU1aDdkSV9hbDIyRmJMUm96VjZmYlMwNkNXM0pXMGlxWHVHWnBGbThNQ0Q3MDJ3Q0RaWjRTSFRiejVLaFl1S3RCWnk3T1pTMUFqN0I2cUkwbDZBLVcxVkVFUkx5X1o0TU1xNE1KdXV3anBE?oc=5",
+      "description": "Hotel Chocolat withdraws popular Christmas boxes over Salmonella risk Food Manufacture",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "UK Food Industry",
+      "title": "Food Ingredients Market Size, Share | Growth Forecast [2034 - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rSkdQWE93bDdDc2ZENzA0a1Vud1BFbTctT0U3NjJZcWFRTThVN1J3U3ZrVzRQbTRwNVhfS2FveUc1TG56NlJSbFluaWt6bXNBdU5FRmxEejVpYlFLejBfZEhxUHZlcEM3emlNMXN4NVR0S3cycFkxY19B?oc=5",
+      "description": "Food Ingredients Market Size, Share | Growth Forecast [2034 Fortune Business Insights",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "Food Safety UK & EU",
@@ -177,13 +191,6 @@
       "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "EU HPP & Food Tech",
-      "title": "UK Gov Chemist Reports Advances in Food Fraud Detection, Chemical Safety Findings - Food Safety Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUxYVllEZFdkdV9fY3NHVFVrQnBzRmZ3UjJwWXpkQ2hLQU15UzhXZjZtRkFSTFd4RVNZTElCMUl0OXFrcm1lb3BNN2R5ejc5ZFhZTTAyOGhvcGM5ZUl4aDE3YzRwbzFXXy1ZWXA3eTQ4YXJ1LWJvNTRvQWNIWkMwblV3ZVRmVk9sS19NM3lJdDUwOGxaSUlTR3dUYlcwUVNjU1U5LUFreGdETmR5aE5vUkN1SzFTVG1vSkdXb21UYTM?oc=5",
-      "description": "UK Gov Chemist Reports Advances in Food Fraud Detection, Chemical Safety Findings Food Safety Magazine",
-      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Equipment & Machines",
       "title": "High Pressure Processing Equipment Market Size, Share, Trends 2036 - Future Market Insights",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalZHdWJ4am9CS1FBbW8xSEUwMFIySTJVTkhNQ1RNTDJqT3M5dTVQTC12N1dvbkZMMEY1eFprZmZaQ01jel9fd2VjX3g3M3V3NnNyb19GY2VWNU9jY0Y4eXdNVTljQm9yaWtyYVlSNFFYaXNJeGJTUk14UDVyRVVXelh3?oc=5",
@@ -238,13 +245,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUNRendkLVI0c0stSU9aOHlFSUlVSGc0bDR6NkFjZ0QxQzJ6VENlN1FJTm1CZlV1U0Y4RGhLS2daODBIT2VxaEF3Rk13bDlUOVpHQ3MwYWhDUE9WMVdoUE01MUlZcEVOWnEzRi1USW9pVm9kSmhDT2RCV3NMTEhSa1RNVmtWRVpHNG1wZFBGS1g5LU5QajdzeVAxQjFzeHE0anRLOFByVm5IZDZ2SFQ4TzFDMGNVRURBaWlzbmRYNXNCMW5KOExJSnBFNkN3OTZnSTNHTlA3R2FJWFQ0a2wtMWdaTl9fUQ?oc=5",
       "description": "The Turmeric Co. brings HPP in-house with £3.6M investment Food Manufacture",
       "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "source": "Quintus Technologies",
-      "title": "Wallwork to showcase increased HIP capacity at Formnext 2026 - Production Engineering Solutions",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmxFcWZGNzllUmd6LUFoYThUcW40QkhJUXk1Vm81VmpaU0FFN0RkZndncTctN1F5RThJRUVsS3UwVXg1NU1TYUVpaDU0MFhBbGRxZDVNNl9XX0lPU0JScU04UXRXMHU4R3JseWp4T05sdEFVYkNBZW5RVUMzQzZuMG9wSmgydjZJWnVjUjR3?oc=5",
-      "description": "Wallwork to showcase increased HIP capacity at Formnext 2026 Production Engineering Solutions",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -338,18 +338,18 @@
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     },
     {
-      "source": "Food Safety UK & EU",
-      "title": "Salmonella outbreak: What we know so far - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40QjJzMnVNbF8yZ0JzVTJsdzdBYXhyVWt3NXd5WmVacWI4bjFoQnRXWGt1SXBaMzlpc0I4cEdscFNkenAtRGZ1MnFjVTk3MG1RMHpmQ0U3Y2lQUQ?oc=5",
-      "description": "Salmonella outbreak: What we know so far BBC",
-      "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
-    },
-    {
       "source": "Salmonella Outbreaks",
       "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
       "description": "Investigation Update: Salmonella Outbreak, August 2026 Centers for Disease Control and Prevention | CDC (.gov)",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Food Safety UK & EU",
+      "title": "Food Fact Check: Can you get salmonella from eggs? What you need to know. - GOV.UK blogs",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmNwbkxtUXo5QVNIemI0M1E3M2p2bEtaVlhVS0RheWNnR21DWGMyNm1kWkZ1S3FJTnRES1UyMDdZWlZaQTlOTXUxSFdSTEJWQ0NCY2Q5MGJxTXE2SVBhYXhJYTh2cVVoZDZ5a216UUJRLXlSZk5nYU5FT0NyZ1NUYnRYXzFWSzFrRnhXRjM2OWpydDZXa0kwOW5wT2VOT21iWHc3cHJ6RGtIQ00?oc=5",
+      "description": "Food Fact Check: Can you get salmonella from eggs? What you need to know. GOV.UK blogs",
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT"
     }
   ]
 }
