@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T00:30:47.539805+00:00",
+  "updated": "2026-12-20T07:40:02.314014+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "organicgirl bagged salads recalled because of Listeria contamination",
+      "link": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
+      "description": "organicgirl is recalling its Baby Spring Mix because state testing showed contamination with Listeria monocytogenes.&#xa0; The recalled product was distributed to customers in six states: California, Washington, Oregon, Iowa, Idaho and Pennsylvania. The recalled product can be identified as follows: Name of Product Size UPC Product Code Use-By",
+      "pubDate": "Sun, 20 Dec 2026 05:01:44 GMT"
+    },
     {
       "source": "Listeria Outbreaks",
       "title": "To brie or not to brie? With all the recent cheese recalls, that is the question - CBC",
@@ -51,13 +58,6 @@
       "pubDate": "Thu, 17 Dec 2026 05:05:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "Settlement reached in fatal Magrudis Listeria case",
-      "link": "https://www.foodsafetynews.com/2026/12/settlement-reached-in-fatal-magrudis-listeria-case/",
-      "description": "A settlement has been reached in a case involving Spain&#x2019;s largest ever reported listeriosis outbreak. Damages totaling &#x20ac;5 million (&#x24;5.35 million) will be paid to the 259 victims participating in the proceedings.",
-      "pubDate": "Thu, 17 Dec 2026 05:03:00 GMT"
-    },
-    {
       "source": "Salmonella Outbreaks",
       "title": "From Texas eggs to Gatorade and NutriBullet blenders, a look back at major 2026 recalls - Dallas News",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNclNvZ1BmOGpjVTBGQ0kxbVFXT21lbDA0LVNVQURSbWtQTzJCOEl2MFJhUDRBaWpXR1ZUVHNOMTBUcHhST1ZUY2lHeGptcUZKVXc1Ylo2R1FENU1yMzBFVDVGN0lndTNJM2VnNUx1LTZQUmRiR0dPUWZrT1NvUkpKcDZOQzlwdw?oc=5",
@@ -72,25 +72,11 @@
       "pubDate": "Wed, 16 Dec 2026 16:58:49 GMT"
     },
     {
-      "source": "HPP Juices & Beverages",
-      "title": "GC–MS Finds Why Heated Apricot Juice Smells Off - Chromatography Online",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVG1Sc2FLMjI0XzUxZi11VnUzXzFOLV8zenRPcG9pUGVkdnozU2xEZWRUa0NhOUpTVTV1bkhpdnc1LXpqdGFzRkh5di14SDNDNTdOSUZWUkR4VnVLOXZreWtkSzlfVHlzUzFFMTVDNWNMdVJCajhvdzBjOFRSQ21TNkJEMTZuLXN4ZTN6YTltbHVnWG8?oc=5",
-      "description": "GC–MS Finds Why Heated Apricot Juice Smells Off Chromatography Online",
-      "pubDate": "Tue, 15 Dec 2026 17:19:58 GMT"
-    },
-    {
       "source": "Quintus Technologies",
       "title": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants - 3D Printing Industry",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUdZeGNrSFVCbXZnYzBrVWQxcVNEN0diQmM4dzNscFJWb2xWY1BBTWJ6OGpiMFRJZ1FydTctUlEyOHh3OXRQTnBHckxIRUE3ekw0anFOQzhCTHdVX3I4RlotaEg5bUZoQkx6QXhsblA1M3N6UlkxdzZPSEE0M09TMWtWbTJEUVpoUXJnT2EyOS04d1NsMnBQZUxPcUlENWhjZHlndld4eVRIdmFFY0s2OTY4NEhXUFpXNkh1M3hOLW9iRVJ4U0tz?oc=5",
       "description": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants 3D Printing Industry",
       "pubDate": "Tue, 15 Dec 2026 10:13:56 GMT"
-    },
-    {
-      "source": "Listeria Outbreaks",
-      "title": "Millions Of Fast Food Biscuits Recalled For Listeria Risk—These Are The Chains Affected - Delish",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU05meVJzczdJWENCRUk0UHI5TVBuS201dm1hcDNHeXNGUXQtcGVJV3VXQms0enQyQi13NVpETEF1cW0tNGZwemMtT2xvcEdyY00zbi1nZDd0YnRwalo1eHdtRElMOGtpaDkzNERYeFRMdFlFby1tMjB6VDBlbjhKYVVkRXgxNk9fNnROWFBSUVdFdVpaY2NKRlVzR3E?oc=5",
-      "description": "Millions Of Fast Food Biscuits Recalled For Listeria Risk—These Are The Chains Affected Delish",
-      "pubDate": "Mon, 14 Dec 2026 22:36:00 GMT"
     },
     {
       "source": "HPP Healthcare & Medical",
@@ -121,6 +107,20 @@
       "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
+      "source": "UK Food Industry",
+      "title": "Food Ingredients Market Size, Share | Growth Forecast [2034 - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rSkdQWE93bDdDc2ZENzA0a1Vud1BFbTctT0U3NjJZcWFRTThVN1J3U3ZrVzRQbTRwNVhfS2FveUc1TG56NlJSbFluaWt6bXNBdU5FRmxEejVpYlFLejBfZEhxUHZlcEM3emlNMXN4NVR0S3cycFkxY19B?oc=5",
+      "description": "Food Ingredients Market Size, Share | Growth Forecast [2034 Fortune Business Insights",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "source": "HPP Healthcare & Medical",
+      "title": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEYwb0FKSE1PSTZtQ1IwTHB1ZHBIbzhSc1piZnR6VTRpODRIaDRUaUx1cGZEVldYT0FjSkdEQ0tpNWVITDZ2eXl5TC1IOFM0V0Qwd0ZLaG9RSlp0WXI5V3NEV0pCYTg5RHFIb0NjOWVmcFVxU0ZILVhHdS10cWVtTk5qTVNfcVk?oc=5",
+      "description": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 Fortune Business Insights",
+      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
       "source": "UK HPP Industry",
       "title": "Thailand’s changing food industry – the opportunity for UK startups - Startups Magazine",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlpwMWpXQW9fYzcwdHRMaUU5NEFCNXplNmRkTmVIZmJpclB6S3Z1T1U5czd0ZUtRa1I2RjV1eERsMG84bW5MVS1Nb2tXNi11Yzd5UUJndXJjVlFJc2s4QWcxR1QwT0xSOUhKZVRGaTF6azVKdGh3dkd2b29hU0RRaXQtXy1jcFU0Z19XaWx0cjBueGdyRDZyODVwVQ?oc=5",
@@ -142,13 +142,6 @@
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
     },
     {
-      "source": "Salmonella Outbreaks",
-      "title": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts - Centers for Disease Control and Prevention | CDC (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WC1SUE5mdTdzbVhKeGk2bVFWWDhPLUdVZ0xvc1FldWFPbVRzVkU1QXE0dFlETHZaanFXcmROSmxJNnNDSWVueE5aMGlLTmxhQ1Nkdl8tdjlaSmJmU1VzQkRUZWFYREZ1S0JvTlQyejdQYmVhX0xv?oc=5",
-      "description": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts Centers for Disease Control and Prevention | CDC (.gov)",
-      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
-    },
-    {
       "source": "Quintus Technologies",
       "title": "Quintus Technologies Appoints Maria Samuelsson as Chief Human Resources Officer - https://hrtoday.in/",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG1MSGV1Tkw5X3B1cUtBR2JibmYteW1OVXZFbUp2REpmTEFZZ3RTVk1wYjNNcDRtUzJQZ2w1MlhMamJwQkZSM0FkdVVYRlJ4WkNnOWhGZGlKUlEtNUxHUlJnZ1BXWHpTOWhCU3VSQXU0bWU1a0lfYXdqR2poeUIwRks2Z2tEa3FiVUZJb2o2QlpRdFRfNlZQT252WTh6UHFs?oc=5",
@@ -168,13 +161,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEJLaWx1ZUI0b1NPbVIyQWVrdDdEZGFPM0U0UUVwRXp4STloVXpNTS1oaGJxdktBODFoa2xRTU8wMGVPWjJlX2pvbVJrMHNqeWlfd0VHeTIydnR3NnAxRWRHQVRyd2JJbjIzNTFaUURveXNLWGlKejhRdnFXVWVvZ2NBdFZUTThwWVlRRENMT3NrSHpqb0pvLVhDNEpuZFNITGZnc2hwU1JMSGc?oc=5",
       "description": "Cold Pressure Council launches new HPP certification mark The National Provisioner",
       "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "source": "HPP Healthcare & Medical",
-      "title": "Conversations with Michael Dong: Why UV Detection Dominates Pharmaceutical Analysis and Quality Control - Chromatography Online",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2FyX2l3MnkxMzhKNWhiZXhtZlpZdVp5M05BbXlGM2w5RktYVmNXTV9RRDlkektuTjcxVkZfVWxlNGo5ZDAwUGNMbmd3d3FpOTVrNzhPY3BRZ0dDYjBvNGtkb0FYcGI3anR5c1NCZUtFbkVydUVhX2VPbWVHNUF5WlRqR0RIX1E3dDNSbFpnQmctaE1aUDNWMUhMVnpPX0F4WFFMZWt4ZHlHeWFXb0tpNXFvcVJkNFczNzlTNFJRRUxLanhoYmxSV2JSTmtSYldtMVZTR1YwMDZaeDhx?oc=5",
-      "description": "Conversations with Michael Dong: Why UV Detection Dominates Pharmaceutical Analysis and Quality Control Chromatography Online",
-      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Innovation & Research",
@@ -219,13 +205,6 @@
       "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "HPP Juices & Beverages",
-      "title": "Pressure Test: Can HPP Cold-Pressed Juice Thrive in the New Functional Beverage Era? - BevNET.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU25mVGozcWpWeTk0bmJMTzhITDV1QVdHRWk0TGwwZmZ3TVVxRnRYVVNoNGVYd0E5M0pudnp6QVJQVWRBeUpEekNlcjB3ckRtSjNQS0t1ZVFYZmdGaV9FUXJ5M0pOamM0S3l0VlpMNk83emRyb3ZZZTdDSXE4ZkFIbGNzWmxHZHlUR0pBQUdUX0FqZV91VGc4RUdWZ3lBdXQ1TFdLeEtIVHBuUHhwQnJaTTFhbF9XTlVtbkktVTRZTUYzaG5r?oc=5",
-      "description": "Pressure Test: Can HPP Cold-Pressed Juice Thrive in the New Functional Beverage Era? BevNET.com",
-      "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Equipment & Machines",
       "title": "HPP Workshop At Oklahoma State Points To Cleaner Labels, Longer Shelf Life For Fresh Foods - The Shelby Report",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQjIyUmFQd1RXYkJzOGtsdkllWWUtbmVIMWpreXNIS2Yyb0NkWWRiT0ZZcjJWaUk3Z0p6VXFFdkk5NkxfeWVRMExzRWJDcm0wVjhsX0dMNWdNcnQ4Ymx4SHM1ZVNTRVhGR2ItR3U3WWsycEtkaEJFaVRlT3VOZFVJZ1V4OFFhYTNIbkpKLWVtSk9BNFZQNkR6bWRYSWsxLTdqbk5xdU1reXU0S3VOY2pldjhRMzF3WGlfMmdDdVp0MzhwalJCWEN2Ug?oc=5",
@@ -262,10 +241,17 @@
     },
     {
       "source": "Quintus Technologies",
-      "title": "Wallwork to showcase increased HIP capacity at Formnext 2026 - Production Engineering Solutions",
+      "title": "Wallwork to showcase increased HIP capacity at Formnext 2026 - PES Media",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmxFcWZGNzllUmd6LUFoYThUcW40QkhJUXk1Vm81VmpaU0FFN0RkZndncTctN1F5RThJRUVsS3UwVXg1NU1TYUVpaDU0MFhBbGRxZDVNNl9XX0lPU0JScU04UXRXMHU4R3JseWp4T05sdEFVYkNBZW5RVUMzQzZuMG9wSmgydjZJWnVjUjR3?oc=5",
-      "description": "Wallwork to showcase increased HIP capacity at Formnext 2026 Production Engineering Solutions",
+      "description": "Wallwork to showcase increased HIP capacity at Formnext 2026 PES Media",
       "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Listeria Outbreaks",
+      "title": "FDA Opened a New Listeria Outbreak Investigation on September 30, 2026: 11 Sick, No Food Named, No States Listed. Here Is What Pregnant Women, Older Adults and Everyone Else Should Know. - Food Poison Journal",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOOUNMd21hSngzQmxUUG1HRW9vSkd3amJJWFNPdWgyYkhhd0VhQjl2U2VtaVlySHZKUk5OUFFCQ3p3R2V5MUlvQ2xiU0l2YmxPVFdGbVlUSklTZkhrN0kwaXY3RTduSUxkUS1GbXV1NWJkSEwwM3FoZndmRDI0bHBmNXpvSW03aTFybFRsMm1Kcy1ZRGZNS2ZRUVNYWjB1dUZzQjM4aWtISlJDeDhXWWF6YXRUSFRrYXN3NkN4RHFhcGI3dEhYV28wWHk0UC1ZcmNnRlpaM0ExS2lYMGwtVV82aklMbnl4eUNoaFFpY0JOaU1NNmpKcTBhWmhRLVdVWVhxUndHR0M1Vy11YmMyWUxVZTFIUUszY1hnNXVUTkhTaXhiT040RWxseVAtZUx5MmV6Y1d6LTJhdXFpSkcxNk16NEt1Qk83MzB2SkU4SlpjQnBjM2pWT2I1SDlwR0xjUQ?oc=5",
+      "description": "FDA Opened a New Listeria Outbreak Investigation on September 30, 2026: 11 Sick, No Food Named, No States Listed. Here Is What Pregnant Women, Older Adults and Everyone Else Should Know. Food Poison Journal",
+      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "UK HPP Industry",
@@ -350,6 +336,20 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
       "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Food Safety UK & EU",
+      "title": "Salmonella outbreak: What we know so far - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40QjJzMnVNbF8yZ0JzVTJsdzdBYXhyVWt3NXd5WmVacWI4bjFoQnRXWGt1SXBaMzlpc0I4cEdscFNkenAtRGZ1MnFjVTk3MG1RMHpmQ0U3Y2lQUQ?oc=5",
+      "description": "Salmonella outbreak: What we know so far BBC",
+      "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
+      "description": "Investigation Update: Salmonella Outbreak, August 2026 Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
     }
   ]
 }
