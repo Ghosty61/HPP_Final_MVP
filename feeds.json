@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T01:58:07.676318+00:00",
+  "updated": "2026-12-23T08:38:10.315479+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "FDA, CDC and state officials won't answer questions about E. coli outbreak",
+      "link": "https://www.foodsafetynews.com/2026/12/fda-cdc-and-state-officials-wont-answer-questions-about-e-coli-outbreak/",
+      "description": "State and federal public health officials are keeping their mouths shut about the recent outbreak of E. coli infections at Tufts University. As of Nov. 19 there were five confirmed cases of E. coli according to the university health services. The infections are suspected to have stemmed from Fresh at",
+      "pubDate": "Wed, 23 Dec 2026 05:05:00 GMT"
+    },
+    {
+      "source": "Food Safety News",
+      "title": "UK reveals impact of cereulide infant formula incident",
+      "link": "https://www.foodsafetynews.com/2026/12/uk-reveals-impact-of-cereulide-infant-formula-incident/",
+      "description": "Four recommendations have been made to improve public health response in reaction to the cereulide contamination incident in the UK. An outbreak investigation was triggered by a national product recall in early 2026 by Nestl&#xe9; of infant formula and further recalls of Nestl&#xe9; and Danone infant milk products",
+      "pubDate": "Wed, 23 Dec 2026 05:03:00 GMT"
+    },
     {
       "source": "Food Safety News",
       "title": "Publisher's Platform: 12 Days of Christmas outbreaks",
@@ -37,25 +51,11 @@
       "pubDate": "Mon, 21 Dec 2026 05:05:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "Listeria rise prompts Australian warning",
-      "link": "https://www.foodsafetynews.com/2026/12/listeria-rise-prompts-australian-warning/",
-      "description": "Health officials in an Australian state have issued a warning after a rise in Listeria infections. The Western Australia (WA) Department of Health is investigating the increase in listeriosis cases.",
-      "pubDate": "Mon, 21 Dec 2026 05:01:00 GMT"
-    },
-    {
       "source": "Salmonella Outbreaks",
       "title": "Food recalls in 2026 led to deaths, hospitalizations and more recalls - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcnhZWGlWZ21iNDZvVkF1TUFRMVZlUmd6NHVBMV9BR29zVEpKUThKOFBrQkxBc19MNTdCUDE5bVEwQVVtXzZQWERPeFRKVkRsbEpINUZ3d0U5LVEtbWRneDV2Rk5UUnV5bWI5dk9QMG1mc1ppMmJBT2wzYWkxb1ZjMXg4S01pQWZHbUFCTE5jeUt4TDFzLU9GOVBaMVViZ3lmN1ZnYjFmRUx1clpFTTM1d1ppeUpmS3c0eDczUXlFZw?oc=5",
       "description": "Food recalls in 2026 led to deaths, hospitalizations and more recalls Houston Chronicle",
       "pubDate": "Sun, 20 Dec 2026 12:17:35 GMT"
-    },
-    {
-      "source": "Food Safety News",
-      "title": "organicgirl bagged salads recalled because of Listeria contamination",
-      "link": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/",
-      "description": "organicgirl is recalling its Baby Spring Mix because state testing showed contamination with Listeria monocytogenes.&#xa0; The recalled product was distributed to customers in six states: California, Washington, Oregon, Iowa, Idaho and Pennsylvania. The recalled product can be identified as follows: Name of Product Size UPC Product Code Use-By",
-      "pubDate": "Sun, 20 Dec 2026 05:01:44 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -91,13 +91,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnhYR2Y2VXhOQjQ4a3RjYVNxQ3pXOVVrTDNyM0tSZWtEaVd0QVFydWdjYWEzOElJQndpeXVtT3ZPQ2xmQWRqMGdjSDJJTHpNMnZ2Vjg2akFVcThXVUVFUlJRQ1FodHpHTmRnX01pdXg2eGlCTzBfYzZUMWl3Q1ZGNVJGdWxndHZxUlAyT2dR?oc=5",
       "description": "Pioneer Frozen Foods' recall follows five big listeria recalls qz.com",
       "pubDate": "Wed, 16 Dec 2026 16:58:49 GMT"
-    },
-    {
-      "source": "Salmonella Outbreaks",
-      "title": "Salmonella Outbreak Linked to Raw Oysters - Centers for Disease Control and Prevention | CDC (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UbDhURTRyTGJkX2RLenFlTWVObzJudUJMYnIxdEdRandOMUpZTV9Na2JCT1E0ejM2dTEtcFJvRFlOc3d0c0dMQzE5cmJPTGlCNk1ha3dMdGtjU2c0V21NZlY1V3JtaDZEMmw2RmdtUE9LcVU?oc=5",
-      "description": "Salmonella Outbreak Linked to Raw Oysters Centers for Disease Control and Prevention | CDC (.gov)",
-      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "HPP Juices & Beverages",
@@ -202,13 +195,6 @@
       "title": "Innovative food processing technique boosts Nebraska companies, educational outreach - Nebraska Today",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSENlZnBvRnYycmFPODBIT18zbVdscWF4dFN4YW5paXhHRlNNT2dzdVlocjFnZTNQT3liVTFKWmdJcFE2ZEtaYkp0eXVPTTh6UDFKY3VmV0s0RkdDdnVvbzZFU2lsSXI0Q21Vc1BWZXFEb3YwWTVEWG5mVFh4R3V4WTM3aUl0MUhCNGdvZ01OVFRxOEhYNUoyY0ZQaHdSbHhDUDdNM1BIS09vaUNkR2E5Smpn?oc=5",
       "description": "Innovative food processing technique boosts Nebraska companies, educational outreach Nebraska Today",
-      "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "source": "EU HPP & Food Tech",
-      "title": "UK Gov Chemist Reports Advances in Food Fraud Detection, Chemical Safety Findings - Food Safety Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdUxYVllEZFdkdV9fY3NHVFVrQnBzRmZ3UjJwWXpkQ2hLQU15UzhXZjZtRkFSTFd4RVNZTElCMUl0OXFrcm1lb3BNN2R5ejc5ZFhZTTAyOGhvcGM5ZUl4aDE3YzRwbzFXXy1ZWXA3eTQ4YXJ1LWJvNTRvQWNIWkMwblV3ZVRmVk9sS19NM3lJdDUwOGxaSUlTR3dUYlcwUVNjU1U5LUFreGdETmR5aE5vUkN1SzFTVG1vSkdXb21UYTM?oc=5",
-      "description": "UK Gov Chemist Reports Advances in Food Fraud Detection, Chemical Safety Findings Food Safety Magazine",
       "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
@@ -324,7 +310,7 @@
       "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
     },
     {
-      "source": "HPP Equipment & Machines",
+      "source": "Avure HPP",
       "title": "High-pressure processing expands beyond juice - Beverage Industry",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzlBX1BVTWNYR2RHendiQzlvVjBWU3ZMNTNEZXQwUlo2bmJ4UFd4OU0yc2k2bUdMZ3JQT19YQkQ1cm1INDAtRkQwb2NySmxrTUVFNUJ3MnpmNldOWWFKTHFzUnlZOVFtX2xJcUZ3M0RSeFV1LUlvRTVrc0M0Q3FlazhRYlpoV3ExNVRxNnJabUI3UQ?oc=5",
       "description": "High-pressure processing expands beyond juice Beverage Industry",
@@ -350,6 +336,20 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
       "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
+      "description": "Investigation Update: Salmonella Outbreak, August 2026 Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Food Safety UK & EU",
+      "title": "Food Fact Check: Can you get salmonella from eggs? What you need to know. - GOV.UK blogs",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmNwbkxtUXo5QVNIemI0M1E3M2p2bEtaVlhVS0RheWNnR21DWGMyNm1kWkZ1S3FJTnRES1UyMDdZWlZaQTlOTXUxSFdSTEJWQ0NCY2Q5MGJxTXE2SVBhYXhJYTh2cVVoZDZ5a216UUJRLXlSZk5nYU5FT0NyZ1NUYnRYXzFWSzFrRnhXRjM2OWpydDZXa0kwOW5wT2VOT21iWHc3cHJ6RGtIQ00?oc=5",
+      "description": "Food Fact Check: Can you get salmonella from eggs? What you need to know. GOV.UK blogs",
+      "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT"
     }
   ]
 }
