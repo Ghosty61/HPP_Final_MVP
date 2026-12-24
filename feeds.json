@@ -1,12 +1,40 @@
 {
-  "updated": "2026-12-23T22:37:36.064795+00:00",
+  "updated": "2026-12-24T05:06:06.130209+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "UK records one death in mango Salmonella outbreak",
+      "link": "https://www.foodsafetynews.com/2026/12/uk-records-one-death-in-mango-salmonella-outbreak/",
+      "description": "A Salmonella outbreak earlier this year sickened more than 40 and killed one person in the United Kingdom and Jersey. Fresh pre-cut mango was the most likely vehicle of Salmonella Typhimurium infection. Between July and August 2026, 43 confirmed cases were reported with 36 in England, two each in",
+      "pubDate": "Thu, 24 Dec 2026 05:04:00 GMT"
+    },
+    {
+      "source": "Food Safety News",
+      "title": "Proper cooking temperature can reduce foodborne illnesses",
+      "link": "https://www.foodsafetynews.com/2026/12/proper-cooking-temperature-can-reduce-lasting-foodborne-illnesses/",
+      "description": "Other tips: Eggnog is a holiday classic, but homemade recipes often call for raw eggs, which can carry Salmonella.",
+      "pubDate": "Thu, 24 Dec 2026 05:02:00 GMT"
+    },
+    {
+      "source": "Listeria Outbreaks",
+      "title": "Listeria Concerns Cap A Troubling Year For Salad Greens: Recall Roundup - Patch",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUR6QTQ2UGdQbldRWWtIQWlnaXNROUl6bEFfQ0p6bktSWHlBQjdxdmkzWWUzNG16aHZjd1ExVXBtYlNWVlpQUDV1NUgwTXN4U1BKbUN6ZHlXaUp5OGtJUXdFWjJibEdTZW9HenlXTFJqckVvTktRcEo4OFN0M3poeXJhZWp1Y2FkeUpLajAyNkNjYUFKd0tfb3owQU1WbFFreGfSAbsBQVVfeXFMT3RadWtpa19EV2I2RGRFMV9jS01JVGdYWnF5amJ3U3FGRnB1Mm5UdFdrQ2JZM1ZKZFo2RmV5b3VDYlFVdmdsbGJiRjdMQzdZTGNHejZRbENvYVAxaFVYRXl3amVXOVZqY0ZOVE9lNEpWTlI1Z1dtZHBPS1ViTlFSdk9QUXJ2ZkpkNTBwLUFlUVdJeXBLVndfWlBuQWJQakZTUGlBQnRZR0NwSTB5X282Ym1EZGlUcjlXRmxqYw?oc=5",
+      "description": "Listeria Concerns Cap A Troubling Year For Salad Greens: Recall Roundup Patch",
+      "pubDate": "Wed, 23 Dec 2026 23:19:21 GMT"
+    },
     {
       "source": "Salmonella Outbreaks",
       "title": "Salmonella Muenster Outbreak Sickens Four as FDA Searches for a Food Source, With No Recall Yet - Medical Daily",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTTU5dUFTMEFTcGZac0htcjQtZGw3dTh3RVcxOElaN3ZVVmVHbzg4bXNsQlhtcFNGanZPa1JXQnNFZXlSdHc1bi0tNkllR2xGSmJHSVU1RExsV0lHXzJTOEFPbW9nd3JGNkRhNzh1Mk12VXZZZkYzUjJaTk12NnotZGN3MFQ2eDJqMUxj?oc=5",
       "description": "Salmonella Muenster Outbreak Sickens Four as FDA Searches for a Food Source, With No Recall Yet Medical Daily",
       "pubDate": "Wed, 23 Dec 2026 13:38:08 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "Salmonella Source Found? UK Links Outbreak to Imported Mango. Who Is Liable? - Diplomacy and Law",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3em41YzJzUUdHc2tvRlg0TEdQTWRESHk1UWI0NkdqT1R3T1pRRWxoX3l1enFTSE9CeHE0dVFxT3U0ai1WXzRYQXVyeFFwQzhEOWdlSE1sZ2dhVU9tRUZaR1FxblFpVDVkN04tUkVEdFY?oc=5",
+      "description": "Salmonella Source Found? UK Links Outbreak to Imported Mango. Who Is Liable? Diplomacy and Law",
+      "pubDate": "Wed, 23 Dec 2026 11:27:26 GMT"
     },
     {
       "source": "Food Safety News",
@@ -37,11 +65,11 @@
       "pubDate": "Tue, 22 Dec 2026 05:07:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "Rare Salmonella type behind outbreak in Austria",
-      "link": "https://www.foodsafetynews.com/2026/12/rare-salmonella-type-behind-outbreak-in-austria/",
-      "description": "The number of reported Salmonella Haifa cases in Austria over the past five years has been very low, with only four cases in 2025.",
-      "pubDate": "Tue, 22 Dec 2026 05:05:00 GMT"
+      "source": "Listeria Outbreaks",
+      "title": "Spring Mix Lettuce Recalled by OrganicGirl Due to Potential Listeria Contamination - Everyday Health",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnBNekhILXc3MDRSLXI2Xy13SGF3Zk5QVWpzUGg0ckpGNlM4MjhBVmUtS1hhdXdzUTQzRTBNSERxSnNUenZxcUE0eF9YOGhyWHlTVkhGR3lQWkF6aWt0Yk05c1lDRjhWRFlPQ2VhNU91ek9JdWVWazlEanRtcXFaUFVITmE4bXl5SU1YU2F0VXptQ2Q1eDlwdVd3?oc=5",
+      "description": "Spring Mix Lettuce Recalled by OrganicGirl Due to Potential Listeria Contamination Everyday Health",
+      "pubDate": "Tue, 22 Dec 2026 01:13:32 GMT"
     },
     {
       "source": "Salmonella Outbreaks",
@@ -56,13 +84,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnpDOWJFMUdHRkVncWZPWEpRM0o1MHU4MHJpUGRuZjJBdmdjeFhtbDN1VzNfeTNCaEt1RHZzYWFWbmdXV1Zudmt2YWlUMmFIemRTYnc3MHNmb2VSYU9uNGdvT2l3SEtiVm1OYXBOb1QzSVVzdllKMVQ2MU9McFFsbGdDUFo3LXBkd2VQQ0pmY3BTZDRCQlhJcmlxUXZoazI3cUNENjkwSWU?oc=5",
       "description": "Popular Brand of Spring Mix Salad Greens Recalled in 6 States Over Listeria Risk: See the Product List TODAY.com",
       "pubDate": "Mon, 21 Dec 2026 17:02:45 GMT"
-    },
-    {
-      "source": "Food Safety News",
-      "title": "Imported berries sicken hundreds in Norway",
-      "link": "https://www.foodsafetynews.com/2026/12/imported-berries-sicken-hundreds-in-norway/",
-      "description": "Berries from Poland have been linked to 200 cases of norovirus in Norway. The Norwegian Food Safety Authority (Mattilsynet) said it suspects imported frozen lingonberries were the cause of several norovirus outbreaks. In November and December, the agency investigated various outbreaks affecting 200 people in various parts of the country.",
-      "pubDate": "Mon, 21 Dec 2026 05:05:00 GMT"
     },
     {
       "source": "Salmonella Outbreaks",
@@ -114,13 +135,6 @@
       "pubDate": "Tue, 15 Dec 2026 10:13:56 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "Millions Of Fast Food Biscuits Recalled For Listeria Risk—These Are The Chains Affected - Delish",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU05meVJzczdJWENCRUk0UHI5TVBuS201dm1hcDNHeXNGUXQtcGVJV3VXQms0enQyQi13NVpETEF1cW0tNGZwemMtT2xvcEdyY00zbi1nZDd0YnRwalo1eHdtRElMOGtpaDkzNERYeFRMdFlFby1tMjB6VDBlbjhKYVVkRXgxNk9fNnROWFBSUVdFdVpaY2NKRlVzR3E?oc=5",
-      "description": "Millions Of Fast Food Biscuits Recalled For Listeria Risk—These Are The Chains Affected Delish",
-      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
-    },
-    {
       "source": "HPP Healthcare & Medical",
       "title": "High Pressure Homogenizers Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0lCcW9LUm52WllPX1BvTU4zUDF5aUFncWtSWk9YUzQzVEN4MGdLN3BNckNHUWpLZzctZ0tOUjBGZmtBUXVnYXFYMXZUbWlLUnJOcVZiS0NKSGRnMXNzZHY0NVNzT05QRnpxVFBvdmhKaXlqWmRob1FrcmlkNGtkRnBCcm9WclRBX2xoOC0tQnZ0NEthWjI1bU1PWXU5T1Fyb2RHQVFfYnBqT2NKOFZIMlZWODZ6SFhfY21N?oc=5",
@@ -140,13 +154,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDZMbWcwLW1YVWZTTjVfYnUxUlVxZU02b1NsaER5RF80T1pnTlNxMUNiWmZvWmFrYlQtd21IRXJJblFhajFSTjVlYk1WSXFZTy1WMWlZRXVNQ3lYUjBadkdMTU51QVhWUFRxemV4el9uSkdWbnVwbWh5WVl6SUpuN2huRnNMUlNGcUl0SjhhMVRDMUZraTJNWXZwMWVFVktSblRtbnR5U2ZGTWZJVVBpeDM0SG5zU3py?oc=5",
       "description": "Dairy ingredients and alternatives market to reach US$148.6B by 2030 - BCC Research reports Food Business Middle East & Africa",
       "pubDate": "Sun, 13 Dec 2026 10:51:19 GMT"
-    },
-    {
-      "source": "Food Safety UK & EU",
-      "title": "Hotel Chocolat withdraws popular Christmas boxes over Salmonella risk - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmVjSVduVFRWWjdXbE9oSjFmRHNQbnFOaExnemtYV0djV2o2aDNNdlltWUZUOHFxR3dncEw5RXFSbHdzb2p5Y0QwaEZFWXU1aDdkSV9hbDIyRmJMUm96VjZmYlMwNkNXM0pXMGlxWHVHWnBGbThNQ0Q3MDJ3Q0RaWjRTSFRiejVLaFl1S3RCWnk3T1pTMUFqN0I2cUkwbDZBLVcxVkVFUkx5X1o0TU1xNE1KdXV3anBE?oc=5",
-      "description": "Hotel Chocolat withdraws popular Christmas boxes over Salmonella risk Food Manufacture",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "UK HPP Industry",
@@ -212,18 +219,18 @@
       "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "HPP Innovation & Research",
-      "title": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow - Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUR5ampCdVZMeHN3bUJBczh3aHhXVnZoSGpDcU80LXBBaENzLWxHWTZLbVdQVWZuWHNXTkdqS1E2SFpfOWlYSXZNRFNqZG5PZkJNRk9nRDR6aGxJVF8xMUtZVnJTU2xfSVVzc2YyYUVJeWt0TEcxcmF0RzdZdENVN1dMOVRuYXJGNElQRWdtcXAyOWJDZVlsLW56ZW5NZXhsanpZZmVSQ1dPQ2pOdlMzZW9hNmRJSXlC?oc=5",
-      "description": "New Food Processing Technology at UGA Helps Georgia Food Businesses Innovate and Grow Morning Ag Clips",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "UK HPP Industry",
       "title": "Event: HPP Innovation Summit - Business Cornwall",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2J2Wk5zX0dsekRzbHhzZUFJVWF4MHU1eUs2UFpxRldPbUhkeUNTTnJOUURzNFFCbzlIUVJ4dndxYjVZMkZSczFQNTM2WmNydVFjbEVvcF9tVHdsWGxtT3RSQ0d1aE1rTlF3TktVVHZoTEtpUHFaZFVHOWx5M3FlUGd2TU5PX0xDX1BDTW5KQWk0cU1GckxEbTNTNkRKdndZ?oc=5",
       "description": "Event: HPP Innovation Summit Business Cornwall",
       "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "Pressure Test: Can HPP Cold-Pressed Juice Thrive in the New Functional Beverage Era? - BevNET.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU25mVGozcWpWeTk0bmJMTzhITDV1QVdHRWk0TGwwZmZ3TVVxRnRYVVNoNGVYd0E5M0pudnp6QVJQVWRBeUpEekNlcjB3ckRtSjNQS0t1ZVFYZmdGaV9FUXJ5M0pOamM0S3l0VlpMNk83emRyb3ZZZTdDSXE4ZkFIbGNzWmxHZHlUR0pBQUdUX0FqZV91VGc4RUdWZ3lBdXQ1TFdLeEtIVHBuUHhwQnJaTTFhbF9XTlVtbkktVTRZTUYzaG5r?oc=5",
+      "description": "Pressure Test: Can HPP Cold-Pressed Juice Thrive in the New Functional Beverage Era? BevNET.com",
+      "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Equipment & Machines",
@@ -268,13 +275,6 @@
       "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "CORE+EP 2025 Annual Report - U.S. Food and Drug Administration (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ25kTnd6aE9qdnBqRjRYNURGdmUxLUZjUF9hOHpZN0lYUHRfR0JwTUJadndVNndXY1dYSGs2TGZaNzM2eUJWT3dLaWxLUnotU2wyZk1QWE1oN2NZcDg1aU5KOGFrM3FRc3M4Tm1aVFZHZjlnZ21MTUpqMmM2Zmhhd3d1a3I?oc=5",
-      "description": "CORE+EP 2025 Annual Report U.S. Food and Drug Administration (.gov)",
-      "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "UK HPP Industry",
       "title": "ROSS details 600-gallon pressure vessel - bestmag.co.uk",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SMmp2VUNXOVI2SVM5VUNYUjh3QTNzTk9RXzZKU3hwRHBKZTlhWmJOOHM1LVVwVzFHSDd4TGdvQ2p1a3VTMl9GVHd2a0FLamxweV90R25YdjdBejVKN0RZTXMzX2lTRmo3RXpRYVBscFlpV2FJ?oc=5",
@@ -303,13 +303,6 @@
       "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT"
     },
     {
-      "source": "UK Food Industry",
-      "title": "UK opens Meats and Foods Industry Advancement Center to strengthen Kentucky agriculture - UKNow",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0dxRXJ0WmtLOEhTSUFFZEtGdFItYjRUeW1hUzQ5Y0RBNTVWODZwdkd0blJzWEQtdHE2ZHNnSExGV1p5b2FWTFJ1bW5WaWpCb2dhWWl0dXUyaU5vVzQ1U3dMWldHYlQ2RXVpeHJ4RlRTNVZ0U1I1VkNCdWluRWxQTDIzME5RRG5UVmR6cHhzR05zVEQ0ZzdJOEE3Q3A0Y0ZHcS1sY0FfV3huUC0tY04wdHc1VENvT2cxb2c?oc=5",
-      "description": "UK opens Meats and Foods Industry Advancement Center to strengthen Kentucky agriculture UKNow",
-      "pubDate": "Wed, 16 Sep 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Healthcare & Medical",
       "title": "Mimicking Breastmilk Lipids: Programming Long-Term Health - EMJ",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXdIOXc0OGVqRU00bm82MGRxa1RNZFA5Wm5xQ0JndmxJLVBSUUtjZFlJSXlyeldyTkpqd0J2VloyS01UVXVNd3NaRm1FLXBNaW16T2tlb0JYcmlSUDZvMDVSeDZIMEtmQlFSNmFpR3BPQy12RWZtV1M2Skw2MldKeEh1SEdETTQ4cTk3Q0h5ZnQwU3BwV1ZFZWROS0VPRldaQ1pBZWZ0WWQzZ2pVLVFQei1pOXJDaDlocGc?oc=5",
@@ -331,7 +324,7 @@
       "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
     },
     {
-      "source": "HPP Equipment & Machines",
+      "source": "Avure HPP",
       "title": "High-pressure processing expands beyond juice - Beverage Industry",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzlBX1BVTWNYR2RHendiQzlvVjBWU3ZMNTNEZXQwUlo2bmJ4UFd4OU0yc2k2bUdMZ3JQT19YQkQ1cm1INDAtRkQwb2NySmxrTUVFNUJ3MnpmNldOWWFKTHFzUnlZOVFtX2xJcUZ3M0RSeFV1LUlvRTVrc0M0Q3FlazhRYlpoV3ExNVRxNnJabUI3UQ?oc=5",
       "description": "High-pressure processing expands beyond juice Beverage Industry",
@@ -349,6 +342,13 @@
       "title": "FAPC to host September high-pressure processing workshop for food industry professionals - OKW News",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnFtZ1dfdzVqMWZCMExKZmdOdGNVM2tVdmQ2akdsOUdreGZzekQyemlsVWhtcmtWb1h5cks2STJDRVZSWlNLZklDNnU3VHpLeDN0aXRpTm9remxKTmoxQW1qREdNOEtHMlN6YkdjUzBuRHpGVUZraGt1dTJwaEpQY1JiUkd0c0dCNWVfWXQwY19sVTNxNkllQlBQOUtzWHdiTEVmY1RqTXR1WE5pWFlsZzVkeWx0UDJaZl9jbzR3eTJTUQ?oc=5",
       "description": "FAPC to host September high-pressure processing workshop for food industry professionals OKW News",
+      "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "UK Food Industry",
+      "title": "New food innovation event helping businesses take products from idea to aisle - Edinburgh Chamber of Commerce",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
+      "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     }
   ]
