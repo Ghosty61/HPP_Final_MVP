@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-25T05:00:01.182560+00:00",
+  "updated": "2026-12-25T13:10:12.785436+00:00",
   "articles": [
+    {
+      "source": "Food Safety News",
+      "title": "Keep the holiday meal safe for the day after with leftover food safety",
+      "link": "https://www.foodsafetynews.com/2026/12/keep-the-holiday-meal-safe-for-the-day-after-with-leftover-food-safety/",
+      "description": "Holiday leftovers are often just as cherished as the main meal itself, but they must be handled with care to avoid foodborne illness. The USDA recommends refrigerating leftovers within two hours of cooking to prevent bacterial growth. Follow these tips to safely store and reheat leftovers: Divide leftovers into small,",
+      "pubDate": "Fri, 25 Dec 2026 05:05:00 GMT"
+    },
     {
       "source": "Salmonella Outbreaks",
       "title": "UK records one death in mango Salmonella outbreak - Food Safety News",
@@ -58,13 +65,6 @@
       "pubDate": "Wed, 23 Dec 2026 05:05:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "UK reveals impact of cereulide infant formula incident",
-      "link": "https://www.foodsafetynews.com/2026/12/uk-reveals-impact-of-cereulide-infant-formula-incident/",
-      "description": "Four recommendations have been made to improve public health response in reaction to the cereulide contamination incident in the UK. An outbreak investigation was triggered by a national product recall in early 2026 by Nestl&#xe9; of infant formula and further recalls of Nestl&#xe9; and Danone infant milk products",
-      "pubDate": "Wed, 23 Dec 2026 05:03:00 GMT"
-    },
-    {
       "source": "Listeria Outbreaks",
       "title": "2026 was a bad year for lettuce — and it's ending with another recall - Yahoo Health",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDRyOFMwQkFVeko3RkpVNDNteDJSWDBlTF9jRnZ6ejluUi1Wb2xXa3o5TFRZekxzc1Rua3BGNDNyZVpCUnZOckstMlEya0F2WklIb3JtREJTc1Q0ZUl6anV2NkZXUzA4X3NjbzhJaW1ZdFA4OWRtaERNcGxCa2NCWnp3UWNKWFVNMFJONUljU1pHVDZGVy1ic1FFb1FON2syX0M1dW9MSXBFUDhnMHVabFdqREwtM0JCcGx2ZEFUdjFRVENNemJKOVFDNHM2M0g0MTdYYWViRlhLWGRwamRObHpLR1pVbzA?oc=5",
@@ -107,7 +107,7 @@
       "pubDate": "Fri, 18 Dec 2026 13:00:00 GMT"
     },
     {
-      "source": "Hiperbaric",
+      "source": "Hiperbaric EU",
       "title": "Hiperbaric expects to bill 119 million in 2026, 37% more and a record figure - Demócrata",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FyemlZSWtQOV9rRVRnM0hqbXNsQXUzcDB3VnhmUG5mSEY0M1E0UWVyMlFMVTFlU2hwSEg3QXF5QmtsRzVnMUFmZ3hqZjFwWGtHUjFnQnlrMnotSkJMOG5jc0dCME04S0dqT2tlLVo2Yi1adDE1RUtYdlNQZ3l5dU1PYmFOTmZ6eDl1aHhtWmxHQldoaDJubVhzSjJ3T0d1TzhWZTVxbUZ2bUZsd3BJTdIBtgFBVV95cUxPMGM0bFhYNFktT2VnQW4yNnk1TU5XWWRvNXBMZlZ5LWFIN0RQQ1dUUlB5QUFJZVZjRVFGdXEzWWllejhOT0FBSzQ4bXZPOEF3SXBjUndwOTUzMG1QdUlUNTNONVppN2hZdGFVTTd3YkVTMTRYVWZsdUFSdjhHLXBmZUVoTmtKQjk0ckd4VEFUaW52LVhRSWVPMVNIWmpudm91ckUwZlJxN0ZXUlRuNjlaNzNzVDFNUQ?oc=5",
       "description": "Hiperbaric expects to bill 119 million in 2026, 37% more and a record figure Demócrata",
@@ -128,25 +128,11 @@
       "pubDate": "Wed, 16 Dec 2026 16:58:49 GMT"
     },
     {
-      "source": "HPP Juices & Beverages",
-      "title": "GC–MS Finds Why Heated Apricot Juice Smells Off - Chromatography Online",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVG1Sc2FLMjI0XzUxZi11VnUzXzFOLV8zenRPcG9pUGVkdnozU2xEZWRUa0NhOUpTVTV1bkhpdnc1LXpqdGFzRkh5di14SDNDNTdOSUZWUkR4VnVLOXZreWtkSzlfVHlzUzFFMTVDNWNMdVJCajhvdzBjOFRSQ21TNkJEMTZuLXN4ZTN6YTltbHVnWG8?oc=5",
-      "description": "GC–MS Finds Why Heated Apricot Juice Smells Off Chromatography Online",
-      "pubDate": "Tue, 15 Dec 2026 17:19:58 GMT"
-    },
-    {
       "source": "Quintus Technologies",
       "title": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants - 3D Printing Industry",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUdZeGNrSFVCbXZnYzBrVWQxcVNEN0diQmM4dzNscFJWb2xWY1BBTWJ6OGpiMFRJZ1FydTctUlEyOHh3OXRQTnBHckxIRUE3ekw0anFOQzhCTHdVX3I4RlotaEg5bUZoQkx6QXhsblA1M3N6UlkxdzZPSEE0M09TMWtWbTJEUVpoUXJnT2EyOS04d1NsMnBQZUxPcUlENWhjZHlndld4eVRIdmFFY0s2OTY4NEhXUFpXNkh1M3hOLW9iRVJ4U0tz?oc=5",
       "description": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants 3D Printing Industry",
       "pubDate": "Tue, 15 Dec 2026 10:13:56 GMT"
-    },
-    {
-      "source": "HPP Healthcare & Medical",
-      "title": "High Pressure Homogenizers Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0lCcW9LUm52WllPX1BvTU4zUDF5aUFncWtSWk9YUzQzVEN4MGdLN3BNckNHUWpLZzctZ0tOUjBGZmtBUXVnYXFYMXZUbWlLUnJOcVZiS0NKSGRnMXNzZHY0NVNzT05QRnpxVFBvdmhKaXlqWmRob1FrcmlkNGtkRnBCcm9WclRBX2xoOC0tQnZ0NEthWjI1bU1PWXU5T1Fyb2RHQVFfYnBqT2NKOFZIMlZWODZ6SFhfY21N?oc=5",
-      "description": "High Pressure Homogenizers Market in South Korea: Size, Trends and Forecast to 2035 IndexBox",
-      "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "HPP Dairy",
@@ -168,6 +154,13 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rSkdQWE93bDdDc2ZENzA0a1Vud1BFbTctT0U3NjJZcWFRTThVN1J3U3ZrVzRQbTRwNVhfS2FveUc1TG56NlJSbFluaWt6bXNBdU5FRmxEejVpYlFLejBfZEhxUHZlcEM3emlNMXN4NVR0S3cycFkxY19B?oc=5",
       "description": "Food Ingredients Market Size, Share | Growth Forecast [2034 Fortune Business Insights",
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "HPP Healthcare & Medical",
+      "title": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 - Fortune Business Insights",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEYwb0FKSE1PSTZtQ1IwTHB1ZHBIbzhSc1piZnR6VTRpODRIaDRUaUx1cGZEVldYT0FjSkdEQ0tpNWVITDZ2eXl5TC1IOFM0V0Qwd0ZLaG9RSlp0WXI5V3NEV0pCYTg5RHFIb0NjOWVmcFVxU0ZILVhHdS10cWVtTk5qTVNfcVk?oc=5",
+      "description": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 Fortune Business Insights",
+      "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "UK HPP Industry",
@@ -258,6 +251,13 @@
       "title": "HPP Workshop At Oklahoma State Points To Cleaner Labels, Longer Shelf Life For Fresh Foods - The Shelby Report",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQjIyUmFQd1RXYkJzOGtsdkllWWUtbmVIMWpreXNIS2Yyb0NkWWRiT0ZZcjJWaUk3Z0p6VXFFdkk5NkxfeWVRMExzRWJDcm0wVjhsX0dMNWdNcnQ4Ymx4SHM1ZVNTRVhGR2ItR3U3WWsycEtkaEJFaVRlT3VOZFVJZ1V4OFFhYTNIbkpKLWVtSk9BNFZQNkR6bWRYSWsxLTdqbk5xdU1reXU0S3VOY2pldjhRMzF3WGlfMmdDdVp0MzhwalJCWEN2Ug?oc=5",
       "description": "HPP Workshop At Oklahoma State Points To Cleaner Labels, Longer Shelf Life For Fresh Foods The Shelby Report",
+      "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "source": "EU HPP & Food Tech",
+      "title": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety - Food Safety Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXRMNUxxOUF3cUhrQ2JrQXltYnAwS2NaUGRuSEZHRV9DNG5yaThiNkN6aUJYOEIyT0E5ZGVyVXRuQkFTaDBQSlQta0dKV2NXRjdQVTBPX2dTM3lCak9LdWRTN2lYcWp4WWwyR2JaanowRl9IY0ZnNmdjYUpYTzZBTl9QRmxnbHFsa05XcFZ0QmtEZUpTRW1veW1GVW0wM054N2xja1ktY0o2SFd0cGo5RnE3bjBnUW1KZGlEZDh0blpCM3FDc1Z6eXhOVjlZOEhvX2h3S0ZaaHNsS096M1h5VHJpWHR3Zw?oc=5",
+      "description": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety Food Safety Magazine",
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
