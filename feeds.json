@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-29T09:10:12.765521+00:00",
+  "updated": "2026-12-29T17:44:36.347049+00:00",
   "articles": [
-    {
-      "source": "HPP Soups & Meals",
-      "title": "ILSI India releases White Paper on Good Food Processing Practices - Food & Beverage News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHo1OUxYTm96LXlXZk90U3pNRFd3clBZYXQ1QzRzZzBiRXZtV3Byc2FxeGdnQnhCT1FwNnRzbTZLOTc5MjNiUWVidGFKNGdKWmp5YnNmbTlOdzNYT2VnLUJIcjZaakFrVnI5TGlHbThXelo4cW8zeExaN2V1S2VDLUJNUHFZYlRIR1JDSmZqNFVvdVktUEZ2MFlBVEx6MW02T0xHcUNqRQ?oc=5",
-      "description": "ILSI India releases White Paper on Good Food Processing Practices Food & Beverage News",
-      "pubDate": "Tue, 29 Dec 2026 06:32:40 GMT"
-    },
-    {
-      "source": "Salmonella Outbreaks",
-      "title": "Top 10 Outbreaks of 2026: Number 4 is Midwest Poultry Salmonella Eggs - Food Poisoning Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUNlT294ajdPbmtmSnEtN1BKa1RRakRhcHdWd1J1emdXTTZXbndEcmRTc3ZCZXJId3gxTE1tWVUxdzNkR3dDZWZuMG1MQS1uOEtRYVI3UG1MMFlxOHpTZ1VWVEFCQU52RjBhV3hVTUhSaW9ETENMZUlERHM4R3M1R2tDVE5oemRBc1A4cElTdlhJLURyQ2l5RlV6OHhWQWc0Z0ZibGktNG9vQnRo?oc=5",
-      "description": "Top 10 Outbreaks of 2026: Number 4 is Midwest Poultry Salmonella Eggs Food Poisoning Bulletin",
-      "pubDate": "Mon, 28 Dec 2026 10:06:55 GMT"
-    },
     {
       "source": "Food Safety News",
       "title": "Recall Recap: Consumers’ most frequent questions of 2026",
@@ -28,6 +14,13 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjJmRVpXSHdTb1dCbWJ2VFlxbkdLaTA1SklhMGQ2bUdySENhU04yOEo3UThPNU94QkhFaGV4RzlLQXRjS0xhd21mOUhXNEJrcFd5NUZKbm5obmhPM0VEUnZmTFItTnFwU3RrR2dfQ2R0X0Z3UWR2LXFIaGlpVWN5aUhnR1JmQWdOMzUtS2g4U05vVEoxVHNFMWdvclVYaEV6TUE?oc=5",
       "description": "Coconut Water And Blood Sugar: What Actually Happens When You Drink It [59dwhLQ8e5A] NTNU",
       "pubDate": "Sun, 27 Dec 2026 02:41:46 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear - Marler Blog",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNZ2xZQWI0eTNZSWRjaXlOUjZuOEdwaUtoU1FmWW9HRmFBZ2hhSFU4bHlMR2hTTVd5cUdQYVBiajZMRHYtQ2ZETDBvdl8tNmFaaFlwYm5JaXVfQjFDakJsWmhSUE9MNTQxc2ZQanEtSi1xdWd4dDZKWVUyOFg5SmhFT0VMWlU1QmRwM3RzUWE2ZjYtVjF2bER4bFFQWkdLNmFOS0ZjakUzcXVZQzlPdGtSOEtuNlFqUjdnOGJEVXJNTnRweURVTnBpSUhQM3AtOVRoZ1AxT21yU1RuTncwVDNyUlNXMFh4ZDlzNTNqdUtEODJyc0dxOV93aWVidmRxYUc0d0hldDRZTGRlWjA4SGk0a0ZpSUJsWGYxNlFXU2lRWi1VQ3NoSmdkZDhaUTFCczFsNzJYUTNzLWpqbGFH?oc=5",
+      "description": "Weekend Wrap-Up: Virginia Found Salmonella in Eight of Ten Little Wicomico River Water Samples Five Days After CDC Closed the Oyster Outbreak. A Washington State Lab Found Listeria in a Bag of organicgirl Salad the Company’s Own Review Had Clear Marler Blog",
+      "pubDate": "Sat, 26 Dec 2026 16:51:41 GMT"
     },
     {
       "source": "Food Safety News",
@@ -114,13 +107,6 @@
       "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "source": "UK Food Industry",
-      "title": "10 reasons to attend Food Manufacture 360 - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmN1RGpDX1drcTd6TlJMWTNyR3BpeDhPTnlFUXRMTTV2OW5fSVRuTWZKTjRsZkdmYnlFQVFOdXAwRTRvamtYYW00amRlaGFWNEZEQXlXdTNyUjRpaFczSlNMem1VZ0l4R0tPQmFPbF83S3VaaldiN3M3bElrcWV4TWNxT2prN2JXSmI4QnhUMy1LLVZ1M0M2NzFxYw?oc=5",
-      "description": "10 reasons to attend Food Manufacture 360 Food Manufacture",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
       "source": "UK HPP Industry",
       "title": "Thailand’s changing food industry – the opportunity for UK startups - Startups Magazine",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlpwMWpXQW9fYzcwdHRMaUU5NEFCNXplNmRkTmVIZmJpclB6S3Z1T1U5czd0ZUtRa1I2RjV1eERsMG84bW5MVS1Nb2tXNi11Yzd5UUJndXJjVlFJc2s4QWcxR1QwT0xSOUhKZVRGaTF6azVKdGh3dkd2b29hU0RRaXQtXy1jcFU0Z19XaWx0cjBueGdyRDZyODVwVQ?oc=5",
@@ -140,13 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2Z6NlBodEh2S0hnR2hJa0pUV3c5OGtVdmJIbDREenJvS3VrVWU1bHBZazJ3aEplQjlhNnhqbFhScnhmcjFxY3ZmQkRaaXIzcEVYSGFIVVJLaG1hWDVNSGkxbFczWS1HTlJoVG1LZDVLb0NqaGFET19faHhHc0xMQTExZWRvN3ROVkpsbHVMXzBCSVg2WHl0Z0RpMmJYVTR2a0E?oc=5",
       "description": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies https://hrtoday.in/",
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
-    },
-    {
-      "source": "Salmonella Outbreaks",
-      "title": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts - Centers for Disease Control and Prevention | CDC (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WC1SUE5mdTdzbVhKeGk2bVFWWDhPLUdVZ0xvc1FldWFPbVRzVkU1QXE0dFlETHZaanFXcmROSmxJNnNDSWVueE5aMGlLTmxhQ1Nkdl8tdjlaSmJmU1VzQkRUZWFYREZ1S0JvTlQyejdQYmVhX0xv?oc=5",
-      "description": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts Centers for Disease Control and Prevention | CDC (.gov)",
-      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "Quintus Technologies",
@@ -219,6 +198,13 @@
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
+      "source": "EU HPP & Food Tech",
+      "title": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety - Food Safety Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXRMNUxxOUF3cUhrQ2JrQXltYnAwS2NaUGRuSEZHRV9DNG5yaThiNkN6aUJYOEIyT0E5ZGVyVXRuQkFTaDBQSlQta0dKV2NXRjdQVTBPX2dTM3lCak9LdWRTN2lYcWp4WWwyR2JaanowRl9IY0ZnNmdjYUpYTzZBTl9QRmxnbHFsa05XcFZ0QmtEZUpTRW1veW1GVW0wM054N2xja1ktY0o2SFd0cGo5RnE3bjBnUW1KZGlEZDh0blpCM3FDc1Z6eXhOVjlZOEhvX2h3S0ZaaHNsS096M1h5VHJpWHR3Zw?oc=5",
+      "description": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety Food Safety Magazine",
+      "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
+    },
+    {
       "source": "Food Safety UK & EU",
       "title": "The Food Standards Agency calls on businesses to withdraw and recall eggs from one Ukrainian food business as investigations find Salmonella Enteritidis contamination - GOV.UK",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQemZHdy1tSS1LbW9YaEN4Y1l3NnVOZ25xLXZReWVxLVRsckJpSzZKam1MR0N6U25IaXZwRzBNRGpGbjBEeEg5U0dlRFlNOVF3M3NxdGprM1VJQXR2N1RHS2NNM1FIVjVmZkRjVGJKejVkbURCWDYxc2ppUTNFelc0MzlMMjdVVVNnY3R6TkVFcmlxOEtHWHR2ejFYd1F5ZkUwTnVYZkNBNGpuaWxzNUdQdHZzZFJwd3BwMGpWejFqeGtybDZaN2N1TUw1UXRXZmQwVUhjOEVZbFQ4STM3enl5ZS0tcGx3ZGxuZXgwME1xN2c0SVRyUHN1QlRwZFBNSVlGN0lOMVNvaFVJSXhnc1JfSkZQTQ?oc=5",
@@ -254,10 +240,10 @@
       "pubDate": "Thu, 24 Sep 2026 09:07:40 GMT"
     },
     {
-      "source": "HPP Equipment & Machines",
-      "title": "HPP workshop highlights technology benefits for pet food processing - Pet Food Processing",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelZBSDBXbzgtSFZMdC1pR3pKQkMzRzM5RVNPYnpqby1vSTJobDJYaDBMaExaNWdOQmpveWxnVDlDMjA5eGFKQy1fMEl6MVJ0ME9XaHNiT3J5RWIzWG0xdm1KV25Mb1RYZmNWRmlaeGEzb2NDQzRzMHlwSmYyRDRNM3kzVUdJVTRrNUlid0hURTF1blVxaFdYa0tNZ3B0U2ZnMV95Um9WYnRwVTVxQ1h4d3ljR3ZxbmM?oc=5",
-      "description": "HPP workshop highlights technology benefits for pet food processing Pet Food Processing",
+      "source": "UK Food Industry",
+      "title": "Multivac UK to open new CX and innovation centre in Manchester - Food Manufacture",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmc2cnZsZzY5X0VacGx5ZjQ2VF9jMFBzQ3ExVkhYMVhJd0t2ZlppYlZ1dDBnaG1UTGdkeDVDUmRNaXhsOGtYejV6c1VvRkcxYkZPMUxVM3NSLWNseHBYc3UxVUJxT08tc3A3Wm5BMzdtb0JUTVJJN0R0TFNQMlVrZkRPamo2U1VVaC1FX2J6OHBnYUhKOGhsRUhjZlFQVEZZTDgwbThwQ0VldzQxQjA1eEN0Q0FWQ3VsSms3R2ZHNklzMGhoNmM0?oc=5",
+      "description": "Multivac UK to open new CX and innovation centre in Manchester Food Manufacture",
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
@@ -276,9 +262,9 @@
     },
     {
       "source": "Hiperbaric",
-      "title": "Hiperbaric Debuts the Most Productive, Smallest-Footprint High-Pressure Processing System at PACK EXPO International 2026 - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXZyd2stTWhCMDlUT1Y5Nk5TZlFLdnlRbjMzaTBEZ3ljeW80RTB6ZEI5T0xfOVh0b0Yxd0hWV1BiWGhHSnVQRjVTRU94eXBBaTk3d29hZ0xTNHA5dFpfaHN1SnlINkltYnJYN0Q2ZXVZZTE4NkJZZXlxdEpLd0w3UWJxRm0wWG5FbkNjWlp0b2g0MzJNbFVBRDZvbG05NHI2REVpNFZMX0lHLTEzSHA1R0hpSzF0QnR1OTVYU0pPLUhXYjBqZlQxOFg2NWVIS1JRNDllRjhLemVfakVLUUhEOW9MWDNxQ3ZFU2REVVg2Q1ZGZWE3RjZfVFFwY1JxeF93M2Fsdmx4SQ?oc=5",
-      "description": "Hiperbaric Debuts the Most Productive, Smallest-Footprint High-Pressure Processing System at PACK EXPO International 2026 PR Newswire",
+      "title": "Hiperbaric Debuts the Most Productive, Smallest-Footprint High-Pressure Processing System at PACK EXPO International 2026 - Webull",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYR21pV0M2YVdtUlhEbC1aWFpPdTl3U1VWdDVKUFVkX1VOeENZSjVjSTVvS3dsU0lhSUVKWDZtYWItSzZ2TFhlNjdDM2lHeG4xbS1faXREZ2Q?oc=5",
+      "description": "Hiperbaric Debuts the Most Productive, Smallest-Footprint High-Pressure Processing System at PACK EXPO International 2026 Webull",
       "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
     },
     {
@@ -303,11 +289,11 @@
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     },
     {
-      "source": "EU HPP & Food Tech",
-      "title": "Fruit juices Made in Italy: quality and innovation - www.greatitalianfoodtrade.it",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHBnZFo0blBzcVd1bUs4bW1jNzd0STRJRUpjamVkRGtycG0yLW5FbS1ZRUlERTZPakFodURrQWtiSWEwTW9wTUY1WUJHZmRsWUd3aHpmbWFDZGJ4Um1LM0VidjlYVXNGZmdVSkh1ejk4OHU4aDNGQzM2T0lISnBqRDRIOWJSeUU?oc=5",
-      "description": "Fruit juices Made in Italy: quality and innovation www.greatitalianfoodtrade.it",
-      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT"
+      "source": "Salmonella Outbreaks",
+      "title": "Investigation Update: Salmonella Outbreak, August 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb05obHd4ZVBoakNZLXo3RXN1eTFHWF9HeHlrRVJERXk5anNKby1QbXNtZkRiSWVZWE51QUlacFBBcDhmUDVmZXREVmNCZ1ZuaEtDVWl3NnZkSGxvQ1FrX2FRRl9PdHpBRHc4UG9qU0dvVmdxV0JkSTEwNWtuZw?oc=5",
+      "description": "Investigation Update: Salmonella Outbreak, August 2026 Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
       "source": "Food Safety UK & EU",
@@ -350,6 +336,20 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTc3LVJURDJVWVNwbGpEYmM2Y0RRWEtjMlVlSlF2N0NZR2NxeHNhZHF2aUNidm01b25NbTFBQ2NUR1VJS3FBd0tGSGV0VzJjdVlIM2trWGJFeldjQlJ2cDF0MWRxQlNMS0hVa3NxMlFsT2ZFbGw1Sjh6OTJZVGE1QnFB?oc=5",
       "description": "HOMMAK’s New G Series: A Lower-RPM Approach to High-Pressure Homogenization Dairynews.today",
       "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Equipment & Machines",
+      "title": "Ross Introduces 250-Gallon Retention Mixers for High-Pressure Processing - Nutritional Outlook",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDBoRW1EZEpqYmQ5Sm9XLVRycFVJN2gzSDNiTkNWX0taRUhvcTlIZlo4UUlvc2tUeldqZ3ZDUEw4bFpLcl9jbW10ZV9DYVpnc1daWS0tc2VyZ0sxSWxDN1llX1J0TGJ1ZUJOVjhVdHViRmg2WDRHRzJTU1Z4UnN3YnpoMkxsWENSblZZV3cwSFJwY1NyQWNGQmxPU190dw?oc=5",
+      "description": "Ross Introduces 250-Gallon Retention Mixers for High-Pressure Processing Nutritional Outlook",
+      "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "source": "HPP Juices & Beverages",
+      "title": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB - LBB - Little Black Book",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXI5UUFKbXE3bE85TmZJeU0yQ0dWQ2RHWFBEWjZOLWxjN1RyUGdaazhLMUJKYTV4alNvN1hPbkVhWGNkeGFIWVVFU3dMSXlxempjSkFrcDJINktoX3ZKeUtQc2RYMFNwZXZzaC10NTJBSnNaZEJudGtGOTRJTGpNRXVWemprdnV1?oc=5",
+      "description": "How Suja Organic Pressed Optimism Out of the Cyclospora Outbreak — LBB LBB - Little Black Book",
+      "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT"
     }
   ]
 }
