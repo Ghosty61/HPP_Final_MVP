@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-29T23:10:14.421955+00:00",
+  "updated": "2026-12-30T05:13:37.726629+00:00",
   "articles": [
     {
       "source": "Food Safety News",
-      "title": "Recall Recap: Consumers’ most frequent questions of 2026",
-      "link": "https://www.foodsafetynews.com/2026/12/recall-recap-consumers-most-frequent-questions-of-2026/",
-      "description": "There&#x2019;s no denying it: 2026 was a year of big recalls. From the record-setting Cyclospora lettuce outbreak, which could be among the largest documented foodborne illness events in U.S. history, to recalled jalape&#xf1;os , eggs , and blueberries , these incidents dominated headlines this past year. As",
-      "pubDate": "Mon, 28 Dec 2026 05:00:00 GMT"
+      "title": "NYC reports huge increase in Listeria infections",
+      "link": "https://www.foodsafetynews.com/2026/12/nyc-reports-huge-increase-in-listeria-infections/",
+      "description": "The health department has not reported a suspected source of the pathogen",
+      "pubDate": "Wed, 30 Dec 2026 05:05:00 GMT"
+    },
+    {
+      "source": "Food Safety News",
+      "title": "Cakes added to recall for Listeria risk",
+      "link": "https://www.foodsafetynews.com/2026/12/cakes-added-to-recall-for-listeria-risk/",
+      "description": "Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico, is expanding its previously announced recall of 29 cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocytogenes. All affected products were distributed through Suspiros",
+      "pubDate": "Wed, 30 Dec 2026 02:17:07 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "Top 10 Outbreaks of 2026: Number 4 is Midwest Poultry Salmonella Eggs - Food Poisoning Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUNlT294ajdPbmtmSnEtN1BKa1RRakRhcHdWd1J1emdXTTZXbndEcmRTc3ZCZXJId3gxTE1tWVUxdzNkR3dDZWZuMG1MQS1uOEtRYVI3UG1MMFlxOHpTZ1VWVEFCQU52RjBhV3hVTUhSaW9ETENMZUlERHM4R3M1R2tDVE5oemRBc1A4cElTdlhJLURyQ2l5RlV6OHhWQWc0Z0ZibGktNG9vQnRo?oc=5",
+      "description": "Top 10 Outbreaks of 2026: Number 4 is Midwest Poultry Salmonella Eggs Food Poisoning Bulletin",
+      "pubDate": "Mon, 28 Dec 2026 10:06:55 GMT"
     },
     {
       "source": "HPP Healthcare & Medical",
@@ -30,13 +44,6 @@
       "pubDate": "Thu, 24 Dec 2026 05:10:11 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "More Lettuce Recalled — For Listeria This Time: Recall Roundup - Patch",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUR6QTQ2UGdQbldRWWtIQWlnaXNROUl6bEFfQ0p6bktSWHlBQjdxdmkzWWUzNG16aHZjd1ExVXBtYlNWVlpQUDV1NUgwTXN4U1BKbUN6ZHlXaUp5OGtJUXdFWjJibEdTZW9HenlXTFJqckVvTktRcEo4OFN0M3poeXJhZWp1Y2FkeUpLajAyNkNjYUFKd0tfb3owQU1WbFFreGfSAawBQVVfeXFMTURmb0pJUHU2VE9aakJmQ1lULTEybXU4OHlQUVg1VjB5OUJaV1hLemdoaFY0bzFsdmt6WDdRUG1aQk5yMXpsOVlBb01wa1NHb1B5MDlST2RTUFpBZW55Nl9QUFAyS1VZVHFyWnE1eVd0TUE3eV85ajJERDR2d0ZrODZZNW90aUg2Uk5aa3hJaU5KbnhqVzRvV1dCb1NNeGlZSklDRFQ2QjdXOGpMXw?oc=5",
-      "description": "More Lettuce Recalled — For Listeria This Time: Recall Roundup Patch",
-      "pubDate": "Wed, 23 Dec 2026 23:19:21 GMT"
-    },
-    {
       "source": "Food Safety UK & EU",
       "title": "Salmonella Source Found? UK Links Outbreak to Imported Mango. Who Is Liable? - Diplomacy and Law",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3em41YzJzUUdHc2tvRlg0TEdQTWRESHk1UWI0NkdqT1R3T1pRRWxoX3l1enFTSE9CeHE0dVFxT3U0ai1WXzRYQXVyeFFwQzhEOWdlSE1sZ2dhVU9tRUZaR1FxblFpVDVkN04tUkVEdFY?oc=5",
@@ -51,11 +58,11 @@
       "pubDate": "Wed, 23 Dec 2026 00:35:00 GMT"
     },
     {
-      "source": "Salmonella Outbreaks",
-      "title": "Food recalls in 2026 led to deaths, hospitalizations and more recalls - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcnhZWGlWZ21iNDZvVkF1TUFRMVZlUmd6NHVBMV9BR29zVEpKUThKOFBrQkxBc19MNTdCUDE5bVEwQVVtXzZQWERPeFRKVkRsbEpINUZ3d0U5LVEtbWRneDV2Rk5UUnV5bWI5dk9QMG1mc1ppMmJBT2wzYWkxb1ZjMXg4S01pQWZHbUFCTE5jeUt4TDFzLU9GOVBaMVViZ3lmN1ZnYjFmRUx1clpFTTM1d1ppeUpmS3c0eDczUXlFZw?oc=5",
-      "description": "Food recalls in 2026 led to deaths, hospitalizations and more recalls Houston Chronicle",
-      "pubDate": "Sun, 20 Dec 2026 12:17:35 GMT"
+      "source": "Listeria Outbreaks",
+      "title": "Popular Brand of Spring Mix Salad Greens Recalled in 6 States Over Listeria Risk: See the Product List - TODAY.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnpDOWJFMUdHRkVncWZPWEpRM0o1MHU4MHJpUGRuZjJBdmdjeFhtbDN1VzNfeTNCaEt1RHZzYWFWbmdXV1Zudmt2YWlUMmFIemRTYnc3MHNmb2VSYU9uNGdvT2l3SEtiVm1OYXBOb1QzSVVzdllKMVQ2MU9McFFsbGdDUFo3LXBkd2VQQ0pmY3BTZDRCQlhJcmlxUXZoazI3cUNENjkwSWU?oc=5",
+      "description": "Popular Brand of Spring Mix Salad Greens Recalled in 6 States Over Listeria Risk: See the Product List TODAY.com",
+      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -91,6 +98,13 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEYwb0FKSE1PSTZtQ1IwTHB1ZHBIbzhSc1piZnR6VTRpODRIaDRUaUx1cGZEVldYT0FjSkdEQ0tpNWVITDZ2eXl5TC1IOFM0V0Qwd0ZLaG9RSlp0WXI5V3NEV0pCYTg5RHFIb0NjOWVmcFVxU0ZILVhHdS10cWVtTk5qTVNfcVk?oc=5",
       "description": "Non-thermal Pasteurization Market Share, Size, &, Report, 2034 Fortune Business Insights",
       "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "source": "UK Food Industry",
+      "title": "10 reasons to attend Food Manufacture 360 - Food Manufacture",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmN1RGpDX1drcTd6TlJMWTNyR3BpeDhPTnlFUXRMTTV2OW5fSVRuTWZKTjRsZkdmYnlFQVFOdXAwRTRvamtYYW00amRlaGFWNEZEQXlXdTNyUjRpaFczSlNMem1VZ0l4R0tPQmFPbF83S3VaaldiN3M3bElrcWV4TWNxT2prN2JXSmI4QnhUMy1LLVZ1M0M2NzFxYw?oc=5",
+      "description": "10 reasons to attend Food Manufacture 360 Food Manufacture",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "UK HPP Industry",
@@ -184,13 +198,6 @@
       "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "EU HPP & Food Tech",
-      "title": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety - Food Safety Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXRMNUxxOUF3cUhrQ2JrQXltYnAwS2NaUGRuSEZHRV9DNG5yaThiNkN6aUJYOEIyT0E5ZGVyVXRuQkFTaDBQSlQta0dKV2NXRjdQVTBPX2dTM3lCak9LdWRTN2lYcWp4WWwyR2JaanowRl9IY0ZnNmdjYUpYTzZBTl9QRmxnbHFsa05XcFZ0QmtEZUpTRW1veW1GVW0wM054N2xja1ktY0o2SFd0cGo5RnE3bjBnUW1KZGlEZDh0blpCM3FDc1Z6eXhOVjlZOEhvX2h3S0ZaaHNsS096M1h5VHJpWHR3Zw?oc=5",
-      "description": "Review Examines Strategies for Reducing Nitrites, Nitrates in Processed Meats While Ensuring Microbial Safety Food Safety Magazine",
-      "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "Food Safety UK & EU",
       "title": "The Food Standards Agency calls on businesses to withdraw and recall eggs from one Ukrainian food business as investigations find Salmonella Enteritidis contamination - GOV.UK",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQemZHdy1tSS1LbW9YaEN4Y1l3NnVOZ25xLXZReWVxLVRsckJpSzZKam1MR0N6U25IaXZwRzBNRGpGbjBEeEg5U0dlRFlNOVF3M3NxdGprM1VJQXR2N1RHS2NNM1FIVjVmZkRjVGJKejVkbURCWDYxc2ppUTNFelc0MzlMMjdVVVNnY3R6TkVFcmlxOEtHWHR2ejFYd1F5ZkUwTnVYZkNBNGpuaWxzNUdQdHZzZFJwd3BwMGpWejFqeGtybDZaN2N1TUw1UXRXZmQwVUhjOEVZbFQ4STM3enl5ZS0tcGx3ZGxuZXgwME1xN2c0SVRyUHN1QlRwZFBNSVlGN0lOMVNvaFVJSXhnc1JfSkZQTQ?oc=5",
@@ -212,13 +219,6 @@
       "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "CORE+EP 2025 Annual Report - U.S. Food and Drug Administration (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ25kTnd6aE9qdnBqRjRYNURGdmUxLUZjUF9hOHpZN0lYUHRfR0JwTUJadndVNndXY1dYSGs2TGZaNzM2eUJWT3dLaWxLUnotU2wyZk1QWE1oN2NZcDg1aU5KOGFrM3FRc3M4Tm1aVFZHZjlnZ21MTUpqMmM2Zmhhd3d1a3I?oc=5",
-      "description": "CORE+EP 2025 Annual Report U.S. Food and Drug Administration (.gov)",
-      "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT"
-    },
-    {
       "source": "HPP Dairy",
       "title": "Dahmes Introduces VacuCoil High Pressure Preheater for Spray Drying - Food Engineering Magazine",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUmJ2aWR2Wi1GVWx3Q0dBWm5HRV9ucERFSFVXcGtKVVU0UHNSbTFJci1rMXVLdFNqTkVnMUx4ZnpDcWhIVy1wQjAtVXVxS09DcGNaV0hxYTQySFRtRFM4TXhEQUdwTVlJOGZEVTlTWWUtQ2pYWXNmcDZxb0lFOHRoUUhmblBvVEVPcXhYb3U0WHI2dVFwV0JTb2VIQjVKTWcyT3BTNzZPbHBRUkFicjA3VnNQRjZOREZwVWc?oc=5",
@@ -238,13 +238,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzhlMUlKTzNoNGdhU3lmdzg5Q3BENFhqM0ZNbkhFWXJoSnFfelFWUTczQUphVUI5bHBzbElrZWJsU0VseFVLY3ZwU3Z5RjZVMWVFQ3F1Yk5RclRMR1F5T0xMWjg0M2FLSGxlNUV4SjJQLTNJdDlQZEtwTHUxQnR5UHhGQ0NLeDI1R01JLXc3Q0pMRWl3V041Y3JSM3dvU1lJbE1LQVplT3AwVjhrQkxrcC1tMmt5NWlwTkVGM2tidzFYQjhpbklxYTBnSTlJMGVZZXZMbVJSeWpWRnc?oc=5",
       "description": "Study Identifies High-Pressure Processing Parameters for Effective Pathogen Reduction in Raw Chicken Food Safety Magazine",
       "pubDate": "Thu, 24 Sep 2026 09:07:40 GMT"
-    },
-    {
-      "source": "UK Food Industry",
-      "title": "Multivac UK to open new CX and innovation centre in Manchester - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmc2cnZsZzY5X0VacGx5ZjQ2VF9jMFBzQ3ExVkhYMVhJd0t2ZlppYlZ1dDBnaG1UTGdkeDVDUmRNaXhsOGtYejV6c1VvRkcxYkZPMUxVM3NSLWNseHBYc3UxVUJxT08tc3A3Wm5BMzdtb0JUTVJJN0R0TFNQMlVrZkRPamo2U1VVaC1FX2J6OHBnYUhKOGhsRUhjZlFQVEZZTDgwbThwQ0VldzQxQjA1eEN0Q0FWQ3VsSms3R2ZHNklzMGhoNmM0?oc=5",
-      "description": "Multivac UK to open new CX and innovation centre in Manchester Food Manufacture",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Dairy",
@@ -287,6 +280,13 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
       "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "source": "Listeria Outbreaks",
+      "title": "Outbreak Investigation of Listeria monocytogenes: Soft Cheese (June 2026) - U.S. Food and Drug Administration (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDUwU3k3c0FIa0duaHZaSjJNSGNLN0lJd0M3T05TNHZsb1NDSHdNMVVnWkhvUldHRGFRQkdoSFItc2c0SVJyUTdqQzlhNXRWdUpIQmRUWmVtTTdidzlKMl9KZEtQOTFCODdzY3ZkeS1WYW50MzVTcUItSnlVbi02azhQLU1uaTE0M0hpU3NDc1ZzQkFOOFM5dzdFemdtdklKS0NKTHVzNWNiVXl6dEdLS0tCTVhBSDRXWHBNOQ?oc=5",
+      "description": "Outbreak Investigation of Listeria monocytogenes: Soft Cheese (June 2026) U.S. Food and Drug Administration (.gov)",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
       "source": "Salmonella Outbreaks",
