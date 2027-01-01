@@ -1,11 +1,25 @@
 {
-  "updated": "2027-01-01T01:13:26.516550+00:00",
+  "updated": "2027-01-01T09:22:29.402130+00:00",
   "articles": [
     {
+      "source": "Food Safety News",
+      "title": "Dutch E. coli outbreak sickens 26 people",
+      "link": "https://www.foodsafetynews.com/2027/01/dutch-e-coli-outbreak-sickens-26-people/",
+      "description": "A Salmonella Saintpaul outbreak is also under investigation",
+      "pubDate": "Fri, 01 Jan 2027 05:06:00 GMT"
+    },
+    {
+      "source": "Food Safety News",
+      "title": "In honor of Doug Powell’s 'Don’t Eat Poop' campaign",
+      "link": "https://www.foodsafetynews.com/2027/01/in-honor-of-doug-powells-dont-eat-poop/",
+      "description": "In 2006, Kansas State University Professor Doug Powell sold T-shirts labeled &#x201c;Don&#x2019;t Eat Poop&#x201d; in several languages. I have one in Chinese. This essay is to honor Powell, longtime author of BarfBlog, who died in November 2026. The hazards Salmonella, Shiga Toxin positive Escherichia coli",
+      "pubDate": "Fri, 01 Jan 2027 05:05:00 GMT"
+    },
+    {
       "source": "Listeria Outbreaks",
-      "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak - WCNC",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYW9jcjZnZGpHRGFyY3JSTVVtdzRKWUpLQjEwc21SLXpiLTl4OE9DTWJzNE95MjBmSFI4eUlRZ2JyQTlhcklFQ3U2dUhwTDFuTVBucm1LZlcxb1ZKYWY4MU51YVMtZUJuY3c0RmNFQUdwdktQaXhuZHI1Sy1Xd3VjZnlwejVBV0JRNlZCY2tWSDZSQnNjeVFjQ0ZfSVl1ZmxvYlQzbDlJd0lsQXkyVzdQa3NfbE9RYWdpYUl5R3V1QmR2RjQ0UDhxRmdUdFJ5SU1kSHc?oc=5",
-      "description": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak WCNC",
+      "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak - KGW",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
+      "description": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak KGW",
       "pubDate": "Thu, 31 Dec 2026 21:09:00 GMT"
     },
     {
@@ -30,13 +44,6 @@
       "pubDate": "Thu, 31 Dec 2026 20:02:00 GMT"
     },
     {
-      "source": "Listeria Outbreaks",
-      "title": "Nationwide cheese recall after two people hospitalized for listeria - Vicksburg Daily News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORk92OHFscGlyR25mSXptN3NYSmxTaElmWGlfMnpPbWd1enNyLTMySWRsOE1maWRiZTFkU2ZNenhHbjlDSUJfX0o4dV9aYWJ4a0pXai1nblNXS2FHSUZrRVBUM3RpeDRNWW5WaDlGVGhXM3ZYVFA4c0h4ZUhCWGgwUVZUSzdkZEpqd1BJS0UxejBtLXNiT2pCU0p3?oc=5",
-      "description": "Nationwide cheese recall after two people hospitalized for listeria Vicksburg Daily News",
-      "pubDate": "Thu, 31 Dec 2026 19:04:19 GMT"
-    },
-    {
       "source": "Food Safety News",
       "title": "Publisher's Platform: The outbreaks of 2026 that never got a name from FDA",
       "link": "https://www.foodsafetynews.com/2026/12/publishers-platform-the-outbreaks-of-2026-that-never-got-a-name-from-fda/",
@@ -58,18 +65,11 @@
       "pubDate": "Thu, 31 Dec 2026 05:03:00 GMT"
     },
     {
-      "source": "Food Safety News",
-      "title": "Italian outbreaks hit decade high",
-      "link": "https://www.foodsafetynews.com/2026/12/italian-outbreaks-hit-decade-high/",
-      "description": "Italy has seen a rise in outbreaks in 2025 to a decade-high with a quarter of epidemics caused by Salmonella. In total, 238 foodborne outbreaks were reported, 38 more than in 2024. This is the highest number in the past 10 years, according to the Istituto Superiore di Sanit&",
-      "pubDate": "Thu, 31 Dec 2026 05:01:00 GMT"
-    },
-    {
-      "source": "Food Safety News",
-      "title": "NYC reports huge increase in Listeria infections",
-      "link": "https://www.foodsafetynews.com/2026/12/nyc-reports-huge-increase-in-listeria-infections/",
-      "description": "The health department has not reported a suspected source of the pathogen",
-      "pubDate": "Wed, 30 Dec 2026 05:05:00 GMT"
+      "source": "Listeria Outbreaks",
+      "title": "Listeria Outbreak Linked to Soft Cheese - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ScnNCV0V6WDl4UTZzbjV5ZFZ3SjZiRHFfaWZEeXhvSXVINFZKVDhyUWNZRkR5N29PcW1SVnJhOFhjaFA0dnVnOU1xNVJlcENaOWo4emxQODdZZmlVNXpkRVBQYXFKVlRKd1NqWDFmTQ?oc=5",
+      "description": "Listeria Outbreak Linked to Soft Cheese Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Thu, 31 Dec 2026 02:24:38 GMT"
     },
     {
       "source": "Listeria Outbreaks",
@@ -168,6 +168,13 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2Z6NlBodEh2S0hnR2hJa0pUV3c5OGtVdmJIbDREenJvS3VrVWU1bHBZazJ3aEplQjlhNnhqbFhScnhmcjFxY3ZmQkRaaXIzcEVYSGFIVVJLaG1hWDVNSGkxbFczWS1HTlJoVG1LZDVLb0NqaGFET19faHhHc0xMQTExZWRvN3ROVkpsbHVMXzBCSVg2WHl0Z0RpMmJYVTR2a0E?oc=5",
       "description": "Maria Samuelsson Appointed Chief Human Resources Officer at Quintus Technologies https://hrtoday.in/",
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
+    },
+    {
+      "source": "Salmonella Outbreaks",
+      "title": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts - Centers for Disease Control and Prevention | CDC (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WC1SUE5mdTdzbVhKeGk2bVFWWDhPLUdVZ0xvc1FldWFPbVRzVkU1QXE0dFlETHZaanFXcmROSmxJNnNDSWVueE5aMGlLTmxhQ1Nkdl8tdjlaSmJmU1VzQkRUZWFYREZ1S0JvTlQyejdQYmVhX0xv?oc=5",
+      "description": "E. coli and Salmonella Outbreak Linked to Alfalfa Sprouts Centers for Disease Control and Prevention | CDC (.gov)",
+      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "Quintus Technologies",
@@ -308,13 +315,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXdIOXc0OGVqRU00bm82MGRxa1RNZFA5Wm5xQ0JndmxJLVBSUUtjZFlJSXlyeldyTkpqd0J2VloyS01UVXVNd3NaRm1FLXBNaW16T2tlb0JYcmlSUDZvMDVSeDZIMEtmQlFSNmFpR3BPQy12RWZtV1M2Skw2MldKeEh1SEdETTQ4cTk3Q0h5ZnQwU3BwV1ZFZWROS0VPRldaQ1pBZWZ0WWQzZ2pVLVFQei1pOXJDaDlocGc?oc=5",
       "description": "Mimicking Breastmilk Lipids: Programming Long-Term Health EMJ",
       "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "source": "UK Food Industry",
-      "title": "Top Five Europe Food & Beverage Events 2026 - Food & Beverage Outlook",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHlnSk1jY24tSXVVOFgxXzFoWXhwU0p2VmtiUXZkaDJ0QVdpdDRnLVZDUnV2Tk02Y3JVcmdIXzNOcWlfZTF1MFZsYVpnc2lLbk9nYnNRTFc3MklZNGNJRUdiSnpHQTlMS01ZQWVOaGxhVHpuQThHb19jSGlORm95aFVkeXJYZzJwRXJiRENTV3V0ZmxxSE5DYk9McXBDdw?oc=5",
-      "description": "Top Five Europe Food & Beverage Events 2026 Food & Beverage Outlook",
-      "pubDate": "Mon, 07 Sep 2026 11:57:05 GMT"
     },
     {
       "source": "Hiperbaric",
