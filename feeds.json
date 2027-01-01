@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:57:11.523728+00:00",
+  "updated": "2027-01-01T23:25:31.007805+00:00",
   "articles": [
     {
       "source": "Listeria Outbreaks",
@@ -93,7 +93,7 @@
       "pubDate": "Sun, 27 Dec 2026 02:41:46 GMT"
     },
     {
-      "source": "Food Safety UK & EU",
+      "source": "Salmonella Outbreaks",
       "title": "UK records one death in mango Salmonella outbreak - Food Safety News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWFOMk5tdWxmTWkxTWpZNXUtZFFOMU1xM3N4R2tkYzd6OEJrWlQybEdGZ3JONGs0Tkt1elRQQ2E3dGRGekhtbWFuRndaM3BjSGlBa2ZhVUpDTHBPcmZtMElLLXlpZ3h6WHRtN1JnUEFOUGJaVkI5UHlkS3BrWVIyN3dKNzFrREdJTTNwVU40Z0trZzg?oc=5",
       "description": "UK records one death in mango Salmonella outbreak Food Safety News",
@@ -317,6 +317,13 @@
       "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT"
     },
     {
+      "source": "UK Food Industry",
+      "title": "Top Five Europe Food & Beverage Events 2026 - Food & Beverage Outlook",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHlnSk1jY24tSXVVOFgxXzFoWXhwU0p2VmtiUXZkaDJ0QVdpdDRnLVZDUnV2Tk02Y3JVcmdIXzNOcWlfZTF1MFZsYVpnc2lLbk9nYnNRTFc3MklZNGNJRUdiSnpHQTlMS01ZQWVOaGxhVHpuQThHb19jSGlORm95aFVkeXJYZzJwRXJiRENTV3V0ZmxxSE5DYk9McXBDdw?oc=5",
+      "description": "Top Five Europe Food & Beverage Events 2026 Food & Beverage Outlook",
+      "pubDate": "Mon, 07 Sep 2026 11:57:05 GMT"
+    },
+    {
       "source": "Hiperbaric",
       "title": "Oklahoma State FAPC Gives Food Industry Professionals a Hands-On Look at HPP Technology - Food Safety Magazine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHZJOGYwRElTT3pBTFRha2VmNjU0V2FLLWZFTWNHWGp5TXN0SzltalQ5NEtEcjZHcVJGbGh1S19JYzhZWGV1U2traVpWNmRGOUMxVmtKQy1wdjk4U2JPWGtLTzZiT0dyTzVfRmt6ZzlnWnhPTDJNTXJNSFpGLVFlaXZzMGpYTXpON2NYbWF2dm9ESUZxd2dNXzdHQ182Q2RCMHptM1dDaGJjbF9MS243QW1NQWZNN0Jmc18weEdMODA2WUxvLXVtU093?oc=5",
@@ -342,13 +349,6 @@
       "title": "HPP Protein Workshop: OSU and Hiperbaric Put Listeria Control and Dark-Cutting Beef Recovery Under Pressure - Food & Beverage Magazine",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeGw2N0hBNzRFOS1PRm1jUERTc1IxSFBRaXo2QllCY213QmhKVW1zcGY1eUZPZVJibF9XMFFDOHZ5ZUYyQktBNVFpWTFCaFRGNTBkNk55M0s0UlVwVXVkTFVwUXlJRFo1X3RORTlDaU1DUmUzUjJBWTE1ZjVsd01GYl9NQzYyR2tXTjl6bVVqanFIaUI2bVUtdG1B?oc=5",
       "description": "HPP Protein Workshop: OSU and Hiperbaric Put Listeria Control and Dark-Cutting Beef Recovery Under Pressure Food & Beverage Magazine",
-      "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "source": "UK Food Industry",
-      "title": "New food innovation event helping businesses take products from idea to aisle - Edinburgh Chamber of Commerce",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
-      "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
     }
   ]
