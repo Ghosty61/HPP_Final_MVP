@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T13:08:06.190289+00:00",
+  "updated": "2027-01-02T19:14:06.397144+00:00",
   "articles": [
+    {
+      "source": "Listeria Outbreaks",
+      "title": "Nationwide cheese recall issued amid listeria outbreak, 2 hospitalized - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNml5T0pORXc0OFpPWTExc1BOdzBmaFo0SHFGMTMzZDJYaHpTSDJrdnNOYjI3b0JWTEdxMjhmZy1WNndLdENoNk03bFhpLTV2MEI4akZ3RThseFJob1hTclpPQm5tYWlQQlRaN3VEWlluRlJmR1h2VzlBQzByOVZESC1veGI1NURKRkRWM0w3TDU3Wi1fcUVGR2JIM1FGX1pJN0RGMg?oc=5",
+      "description": "Nationwide cheese recall issued amid listeria outbreak, 2 hospitalized TheStreet",
+      "pubDate": "Sat, 02 Jan 2027 17:13:00 GMT"
+    },
+    {
+      "source": "Listeria Outbreaks",
+      "title": "2 hospitalized in listeria outbreak linked to nationwide soft cheese recall - WCVB",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdG9Bald4bjYtV2JjaDNDckl3QllFZnR0SHMtT3VlREIzSjdrdGRBU3UyOFBRRFRNakV1bkwxU19idnotQklxU1BudTZ2ZVBSbTB2dko1WFd3RF9XajgyVDQ4eEZaQThJTUpIanpKOWlWdFlDREtvSlZEbUdoNzB0aE90Mkc0NG5EYVpDcWxSSU8?oc=5",
+      "description": "2 hospitalized in listeria outbreak linked to nationwide soft cheese recall WCVB",
+      "pubDate": "Sat, 02 Jan 2027 16:23:00 GMT"
+    },
     {
       "source": "Listeria Outbreaks",
       "title": "3 Cheeses Linked to Listeria Outbreak Now Recalled Nationwide: See the Full List - TODAY.com",
@@ -24,24 +38,10 @@
     },
     {
       "source": "Listeria Outbreaks",
-      "title": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak - KGW",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVESzBTdFNzRzlseFBTM2g2V0dQcU1RRGpPZEpTZnRkUzNhWnBIbnpPTGhhWVc0VmpJcmt2d3J3MFhGWloyQWhQYnR6UTJ3QTF1MTlXcnBBOXlhQzJWUndfM2VaaGtGTU4zamlEZXJyR0FoN2dqeDltalNCUzRERjFmNUp1dnBWNERITVJ4U3FVQlRPRDVUQk83ZUNEZjJsMHhiaTJrdGg3Y0RPLVVvY21wYWpMd3FJUldSNVBqX1libVRJU0lhZGlKeE54SHF2?oc=5",
-      "description": "Brie and quinta cheeses recalled as FDA investigates multistate listeria outbreak KGW",
-      "pubDate": "Thu, 31 Dec 2026 21:09:00 GMT"
-    },
-    {
-      "source": "Listeria Outbreaks",
       "title": "Company recalls 3 varieties of cheese amid Listeria outbreak that hospitalized 2 people - LiveNOW from FOX",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOREROTzZuVlFEaS1DT0hReU51YWtFR1NoSVd2cWFrMERVV3h6Z1VzOVBXSjZFZkk2N211VkdOb2N5QmVoWkpsMVlVRGxmbzhqMnRndEV1REwyUmJsaXVCU1RSTzFxSHJ5dXNBUG9ybzNxQ1dfZC1tdWxQcktxdFdlNF92MkRQcDA?oc=5",
       "description": "Company recalls 3 varieties of cheese amid Listeria outbreak that hospitalized 2 people LiveNOW from FOX",
       "pubDate": "Thu, 31 Dec 2026 20:34:37 GMT"
-    },
-    {
-      "source": "Listeria Outbreaks",
-      "title": "Listeria outbreak traced to cheese - Food Safety News",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Xc1JZVXRxT1lhQTc4Rkk0b2c0TVM4Y3F4MmRPQ0xHN3NwbkVLaFRqaXFNVTA1QWtoLVhubnM1d0w1S0x5REdYZGtwUU9CTEVHU0FPam9xczJJM2gtZW9RcV9zbmRjUWlqMGZHNHA5NWRRbDRGWDh1LXd3TEotOFU?oc=5",
-      "description": "Listeria outbreak traced to cheese Food Safety News",
-      "pubDate": "Thu, 31 Dec 2026 05:06:51 GMT"
     },
     {
       "source": "Food Safety News",
@@ -100,13 +100,6 @@
       "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT"
     },
     {
-      "source": "Salmonella Outbreaks",
-      "title": "FDA, CDC Find 20 Percent of Illnesses in Three Produce-Related Salmonella Outbreaks Happened After Recalls - Food Safety Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdnM4VHE3S2NERGdYS2MzemlGRTB5TmpEWUtaNVczQ1puclVxYzRER0w1ZHVnVWRRNjNsQ0ctMG5BY084Y3FTZGZhZks2MkJFXzl4UU9xcm9GNjNfa3NKM0VuZnhRVUtScHpFR0FDUnV4T0lZT3lJeGRZcGh3RXhOcFY2c1pLT2JGWm1sLVZVZzVEN3lad3l4WkRycmdqcF9VUjFUdEpjZnJHY2hRbkktbTk5ajFWUWF1RTVKOWo0Z2VOWFI1T3pwT0xPTVRoOGI1amRwc180WnVKYkJaM2FBNmNR?oc=5",
-      "description": "FDA, CDC Find 20 Percent of Illnesses in Three Produce-Related Salmonella Outbreaks Happened After Recalls Food Safety Magazine",
-      "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
-    },
-    {
       "source": "Quintus Technologies",
       "title": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants - 3D Printing Industry",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUdZeGNrSFVCbXZnYzBrVWQxcVNEN0diQmM4dzNscFJWb2xWY1BBTWJ6OGpiMFRJZ1FydTctUlEyOHh3OXRQTnBHckxIRUE3ekw0anFOQzhCTHdVX3I4RlotaEg5bUZoQkx6QXhsblA1M3N6UlkxdzZPSEE0M09TMWtWbTJEUVpoUXJnT2EyOS04d1NsMnBQZUxPcUlENWhjZHlndld4eVRIdmFFY0s2OTY4NEhXUFpXNkh1M3hOLW9iRVJ4U0tz?oc=5",
@@ -119,6 +112,13 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDZMbWcwLW1YVWZTTjVfYnUxUlVxZU02b1NsaER5RF80T1pnTlNxMUNiWmZvWmFrYlQtd21IRXJJblFhajFSTjVlYk1WSXFZTy1WMWlZRXVNQ3lYUjBadkdMTU51QVhWUFRxemV4el9uSkdWbnVwbWh5WVl6SUpuN2huRnNMUlNGcUl0SjhhMVRDMUZraTJNWXZwMWVFVktSblRtbnR5U2ZGTWZJVVBpeDM0SG5zU3py?oc=5",
       "description": "Dairy ingredients and alternatives market to reach US$148.6B by 2030 - BCC Research reports Food Business Middle East & Africa",
       "pubDate": "Sun, 13 Dec 2026 10:51:19 GMT"
+    },
+    {
+      "source": "UK Food Industry",
+      "title": "How is formulation science and functional ingredients driving food innovation? - Nutraceutical Business Review",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWlTb2dYY0ZqdG9UR1NLd2ZKSjZWTExMR0MzSHBRYmdUYUxjeUVLT2JWVWd1QTUwVlg3cUFwR3ZpYkhGUldLMHNZYmNra1hxQXBFZFMwYXloZ2lNbHh5dE5PQ2JVYlVLNTZwU1hfVXlhT1ktT3U4Qkw0N0dPRWkzVnRaYk5VbVI2YTR4cVkxYU8ybDFPR1E?oc=5",
+      "description": "How is formulation science and functional ingredients driving food innovation? Nutraceutical Business Review",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
       "source": "HPP Healthcare & Medical",
@@ -156,6 +156,13 @@
       "pubDate": "Thu, 12 Nov 2026 07:42:09 GMT"
     },
     {
+      "source": "EU HPP & Food Tech",
+      "title": "Food Processing Equipment Market Size, Share, Trends 2036 - Future Market Insights",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxON2dJSGRockNmckhCU3g5YXNWX0otS3VYUzUzclNtODZxUWFMdU1OZFBsc1NkVlN1NzQ4V0xLajVQc1BCcTBEd2l1V0FwQW5WQ1p1aTJPTldOMDduWldwN0RBcmU1VUdqbTU4UlRmcjVqYnA5Q0N2QldVS2hSckhVZ1gzRQ?oc=5",
+      "description": "Food Processing Equipment Market Size, Share, Trends 2036 Future Market Insights",
+      "pubDate": "Fri, 06 Nov 2026 08:00:00 GMT"
+    },
+    {
       "source": "Quintus Technologies",
       "title": "Quintus Technologies Appoints Maria Samuelsson as Chief Human Resources Officer - https://hrtoday.in/",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG1MSGV1Tkw5X3B1cUtBR2JibmYteW1OVXZFbUp2REpmTEFZZ3RTVk1wYjNNcDRtUzJQZ2w1MlhMamJwQkZSM0FkdVVYRlJ4WkNnOWhGZGlKUlEtNUxHUlJnZ1BXWHpTOWhCU3VSQXU0bWU1a0lfYXdqR2poeUIwRks2Z2tEa3FiVUZJb2o2QlpRdFRfNlZQT252WTh6UHFs?oc=5",
@@ -191,24 +198,17 @@
       "pubDate": "Mon, 26 Oct 2026 07:00:00 GMT"
     },
     {
-      "source": "Food Safety UK & EU",
-      "title": "Two major retailers pull seafood products over Listeria contamination - Food Manufacture",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkhmZ0RUOWhGbXBNRmluc2tNRlp4b0MwWTlneno5Q3FZdXo4TUNOYzBkWldUT1MyWkJqdjJ1YmF6NV93Tk5YSm9wcGp3dXRoMmVVZHRsR2luTUZUdnI4cF83YXNXV1A2dU5fcEQyT1R0MVAtV3laQTlJb1ZzbUVSalQ2cVZ6M0hvTVZMdElmUzE4TW0xQi1ETFY3dlI4TVktMzhYbWpoTDloajFjZllDZllR?oc=5",
-      "description": "Two major retailers pull seafood products over Listeria contamination Food Manufacture",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
+      "source": "Salmonella Outbreaks",
+      "title": "CDC Tracking 5 Active Food-Borne Outbreaks Tied to Oysters, Cheese, Sprouts - Contagion Live",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTkhUZWtnYjc2UVUtZkVJbjl1d2xKRmpZZFlzSG9HUGpxRGlNUF94LWdOSXEyWVFYLXVUT0lnelh6d2Q2ZFZHZ0szSHdzNXJ5a2dybEtCMzlQbVpjVUdZVzVFM011Qm1tZS15MGlpMWFxOG1Md3hoaW4yMF9OWmVRbnZFTkUxUjB6c1gzNWx6bTVidUF3TEE?oc=5",
+      "description": "CDC Tracking 5 Active Food-Borne Outbreaks Tied to Oysters, Cheese, Sprouts Contagion Live",
+      "pubDate": "Sat, 24 Oct 2026 07:00:00 GMT"
     },
     {
       "source": "HPP Soups & Meals",
       "title": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s - KamCity",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSTF2bDhja01pVHFFNlZtNHRxZm5uN0lCaHlqdF94MVlOWEp1RmJtMi1fX2dDZ25vUktfRWEyNHZ2U2xIRFdyb2VFQW82T0VkeUxDSXAwdFpmNzdDdmpGWVJ6QjNjSzQ3OVh3MlQ2M3dfVWdrTnVoc0FraVNta2YzZDZNYkZFRzQ5V1R4TjhTenJ4cmtydFVwNTlrS1FueWlXM2VTcG5Ka3RBTWRydkJuRFhUTlplS21WRnBv?oc=5",
       "description": "Odysea Enters Ready-Meal Market With New Pasta Range At Sainsbury’s KamCity",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "source": "EU HPP & Food Tech",
-      "title": "High Pressure Processing Equipment Market Size, Share, Trends 2036 - Future Market Insights",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalZHdWJ4am9CS1FBbW8xSEUwMFIySTJVTkhNQ1RNTDJqT3M5dTVQTC12N1dvbkZMMEY1eFprZmZaQ01jel9fd2VjX3g3M3V3NnNyb19GY2VWNU9jY0Y4eXdNVTljQm9yaWtyYVlSNFFYaXNJeGJTUk14UDVyRVVXelh3?oc=5",
-      "description": "High Pressure Processing Equipment Market Size, Share, Trends 2036 Future Market Insights",
       "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT"
     },
     {
@@ -296,6 +296,13 @@
       "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
     },
     {
+      "source": "UK Food Industry",
+      "title": "Multivac UK to open new CX and innovation centre in Manchester - Food Manufacture",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmc2cnZsZzY5X0VacGx5ZjQ2VF9jMFBzQ3ExVkhYMVhJd0t2ZlppYlZ1dDBnaG1UTGdkeDVDUmRNaXhsOGtYejV6c1VvRkcxYkZPMUxVM3NSLWNseHBYc3UxVUJxT08tc3A3Wm5BMzdtb0JUTVJJN0R0TFNQMlVrZkRPamo2U1VVaC1FX2J6OHBnYUhKOGhsRUhjZlFQVEZZTDgwbThwQ0VldzQxQjA1eEN0Q0FWQ3VsSms3R2ZHNklzMGhoNmM0?oc=5",
+      "description": "Multivac UK to open new CX and innovation centre in Manchester Food Manufacture",
+      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT"
+    },
+    {
       "source": "HPP Dairy",
       "title": "Microbial responses to emerging technologies in fermented dairy processing: Implications for product development - Wiley Online Library",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMcUFFaXNZYnBIMldNRHprcmdvMEpXZ3Bkb3JMdGNJcUQ3UnpjQl9nLU84cFR6M2tfNEdWcmZwY00xeUZlakhBVHByZjRmbmU0SnJ6VThvZVdsVXlHQVd0VGx6Qk5tS0RZTWJZcnlaSmFkUQ?oc=5",
@@ -343,13 +350,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1N3Y1VhUkNnN21iVG5HcVFZalJiM2g1LU1Oc1FpWkJhWGZnQ1dqTEg1d1B6RkVUS3RoTkRIRlYwMFFGZEhhZTd6RDMySHZUM3ZobU9veG1lNU1qVkY3aHcxTmQ2aHhEOWIzMlhRUGxZLTR3NTFUTWM2MFJXeWNEc2duR0NlejVPaXVqa0NLT2lUbDdlWlBocWdXNUxpVnJ5VUhoNWY3QVk0aWozU05ROUYySQ?oc=5",
       "description": "New food innovation event helping businesses take products from idea to aisle Edinburgh Chamber of Commerce",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "source": "EU HPP & Food Tech",
-      "title": "Fruit juices Made in Italy: quality and innovation - www.greatitalianfoodtrade.it",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHBnZFo0blBzcVd1bUs4bW1jNzd0STRJRUpjamVkRGtycG0yLW5FbS1ZRUlERTZPakFodURrQWtiSWEwTW9wTUY1WUJHZmRsWUd3aHpmbWFDZGJ4Um1LM0VidjlYVXNGZmdVSkh1ejk4OHU4aDNGQzM2T0lISnBqRDRIOWJSeUU?oc=5",
-      "description": "Fruit juices Made in Italy: quality and innovation www.greatitalianfoodtrade.it",
-      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT"
     }
   ]
 }
